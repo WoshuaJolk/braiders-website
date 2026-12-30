@@ -168,14 +168,14 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
   {
     name: "Bart Bailey",
     credentials: "MBA",
-    photo: "bart-bailey.jpg",
+    photo: "bart-bailey-headshot.webp",
     affiliations: communityExpertAffiliations,
     bio: [],
   },
   {
     name: "Cándida A. Bidó",
     credentials: "MPH",
-    photo: "candida-bido.jpg",
+    photo: "candida-bido-headshot.webp",
     affiliations: communityExpertAffiliations,
     bio: [],
   },
