@@ -127,7 +127,7 @@ export const experts: Expert[] = [
   },
   {
     name: "Paola Ogando",
-    expertise: "Alzheimer’s Care & Social Work",
+    expertise: "Alzheimer's Caregiver Supports and Social Work",
     photo: "paola-ogando.jpg",
     affiliations: [
       { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Program Director of Social Work and Patient Care Coordinator" },
