@@ -183,10 +183,6 @@ export default function Home() {
               <a className="button" href={exchangeSignup}>Join the network <ArrowRight size={20} /></a>
               <a className="text-link" href={exchangeFlyer}>View the network flyer <ArrowUpRight size={19} /></a>
             </div>
-            <p className="exchange-form-note">
-              Our sign-up form currently uses the network’s former name. Prefer to connect directly?{" "}
-              <a href={exchangeContact}>Email us</a>.
-            </p>
           </article>
           <article className="exchange-card">
             <h3>BRAID Community Exchange Events</h3>
@@ -200,6 +196,10 @@ export default function Home() {
             </div>
           </article>
         </div>
+        <p className="exchange-form-note">
+          Our sign-up form currently uses the network’s former name. Prefer to connect directly?{" "}
+          <a href={exchangeContact}>Email us</a>.
+        </p>
       </section>
 
       <section className="container split faq" id="faq">

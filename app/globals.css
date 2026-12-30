@@ -960,7 +960,7 @@ address svg {
 }
 
 .exchange-definition h2 {
-  font-size: clamp(2.45rem, 4.3vw, 4.2rem);
+  font-size: clamp(2.45rem, 3.75vw, 3.8rem);
   line-height: 1.06;
   text-wrap: balance;
 }
@@ -1025,7 +1025,8 @@ address svg {
   padding-top: 8px;
 }
 
-.exchange-card .exchange-form-note {
+.exchange-form-note {
+  margin-top: 14px;
   font-size: 0.875rem;
   line-height: 1.45;
 }
