@@ -198,6 +198,18 @@
   gap: 38px 28px;
 }
 
+.student-placeholder {
+  display: grid;
+  place-items: center;
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  background: var(--tint);
+  color: var(--blue);
+  font-size: 2rem;
+  font-weight: 650;
+}
+
 .students h3 {
   font-size: 1.45rem;
   margin: 16px 0 6px;
@@ -570,7 +582,7 @@ body:has(.contact-page) #get-involved {
     gap: 30px 18px;
   }
 
-  .students img {
+  .students img, .student-placeholder {
     width: 104px;
     height: 104px;
   }

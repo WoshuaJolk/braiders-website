@@ -48,9 +48,15 @@ export default function TeamPage() {
       <section className="team-group">
         <h2>Students</h2>
         <ul className="students">
-          {students.map(({ name, school, year }) => (
+          {students.map(({ name, photo, school, year }) => (
             <li key={name}>
-              <Image src={`/images/team/${name.toLowerCase().replace(" ", "-")}.jpg`} alt="" width={132} height={132} />
+              {photo ? (
+                <Image src={`/images/team/${photo}`} alt="" width={132} height={132} />
+              ) : (
+                <span className="student-placeholder" aria-hidden="true">
+                  {name.split(",")[0].split(" ").map((part) => part[0]).join("")}
+                </span>
+              )}
               <h3>{name}</h3>
               <p>{school}<br />{year}</p>
             </li>

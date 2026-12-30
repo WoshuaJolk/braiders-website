@@ -127,20 +127,23 @@ export const experts: Expert[] = [
   },
 ];
 
-// Photos live at /images/team/first-last.jpg.
-export const students = [
-  { name: "Sarah Jacobs", school: einstein, year: "MD Class of 2025" },
-  { name: "Nancy Yone", school: einstein, year: "MD Class of 2025" },
-  { name: "Sarah McNeilly", school: einstein, year: "MD Class of 2025" },
-  { name: "Phillip Chen", school: einstein, year: "MD Class of 2025" },
-  { name: "Saba Saidi", school: einstein, year: "MD Class of 2027" },
-  { name: "Sanjana Boyapalli", school: einstein, year: "MD Class of 2028" },
-  { name: "Rachel Sklar", school: einstein, year: "MD Class of 2028" },
-  { name: "Noah Jacobs", school: einstein, year: "MSTP Class of 2032" },
-  { name: "Katherine Wang", school: einstein, year: "MD Class of 2028" },
-  { name: "Shubarna Akhter", school: einstein, year: "MD Class of 2026" },
-  { name: "Christa Farris", school: "Quinnipiac University", year: "Class of 2025" },
-  { name: "James Campanella", school: einstein, year: "Class of 2028" },
-  { name: "Caroline Gutierrez", school: "CUNY Hunter College", year: "Class of 2024" },
-  { name: "Sofia Caballero", school: "Oberlin College", year: "Class of 2027" },
+// Photo filenames are independent of display names and credentials. Use null until a photo is available.
+type Student = { name: string; photo: string | null; school: string; year: string };
+
+export const students: Student[] = [
+  { name: "Sarah Jacobs, MD", photo: "sarah-jacobs.jpg", school: einstein, year: "MD Class of 2025" },
+  { name: "Nancy Yone, MD", photo: "nancy-yone.jpg", school: einstein, year: "MD Class of 2025" },
+  { name: "Sarah McNeilly, MD", photo: "sarah-mcneilly.jpg", school: einstein, year: "MD Class of 2025" },
+  { name: "Phillip Chen, MD", photo: "phillip-chen.jpg", school: einstein, year: "MD Class of 2025" },
+  { name: "Saba Saidi", photo: "saba-saidi.jpg", school: einstein, year: "MD Class of 2027" },
+  { name: "Sanjana Boyapalli", photo: "sanjana-boyapalli.jpg", school: einstein, year: "MD Class of 2028" },
+  { name: "Rachel Sklar", photo: "rachel-sklar.jpg", school: einstein, year: "MD Class of 2028" },
+  { name: "Noah Jacobs", photo: "noah-jacobs.jpg", school: einstein, year: "MSTP Class of 2032" },
+  { name: "Katherine Wang", photo: "katherine-wang.jpg", school: einstein, year: "MD Class of 2028" },
+  { name: "Shubarna Akhter", photo: "shubarna-akhter.jpg", school: einstein, year: "MD Class of 2026" },
+  { name: "Christa Farris", photo: "christa-farris.jpg", school: "Quinnipiac University", year: "Class of 2025" },
+  { name: "James Campanella", photo: "james-campanella.jpg", school: einstein, year: "Class of 2028" },
+  { name: "Caroline Gutierrez", photo: "caroline-gutierrez.jpg", school: "CUNY Hunter College", year: "Class of 2024" },
+  { name: "Sofia Caballero", photo: "sofia-caballero.jpg", school: "Oberlin College", year: "Class of 2027" },
+  { name: "Maayan Rosenfield", photo: null, school: einstein, year: "Class of 2029" },
 ];
