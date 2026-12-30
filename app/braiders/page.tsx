@@ -1,5 +1,5 @@
 import { Meet } from "../components/meet";
-import { fullName, listedBraiders } from "../content";
+import { directoryOnlyBraiders, fullName, listedBraiders } from "../content";
 import { pageMetadata } from "../social";
 
 export const metadata = pageMetadata({
@@ -33,6 +33,15 @@ export default function BraidersPage() {
             affiliations={person.affiliations}
             bio={person.bio}
             resources={`/${person.id}`}
+          />
+        ))}
+        {directoryOnlyBraiders.map((person) => (
+          <Meet
+            key={person.name}
+            name={fullName(person)}
+            photo={`/images/leaders/${person.photo}`}
+            affiliations={person.affiliations}
+            bio={person.bio}
           />
         ))}
       </div>

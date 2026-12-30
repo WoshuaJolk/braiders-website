@@ -157,6 +157,36 @@ export const braiders: Braider[] = [
 
 export const listedBraiders = braiders.filter(({ listed }) => listed);
 
+// Community experts introduced in the directory before personalized resources are assigned.
+type DirectoryBraider = Pick<Braider, "name" | "credentials" | "affiliations" | "bio"> & { photo: string };
+
+const communityExpertAffiliations: Affiliation[] = [
+  { place: populationHealth, role: "BRAID Community Expert" },
+];
+
+export const directoryOnlyBraiders: DirectoryBraider[] = [
+  {
+    name: "Bart Bailey",
+    credentials: "MBA",
+    photo: "bart-bailey.jpg",
+    affiliations: communityExpertAffiliations,
+    bio: [],
+  },
+  {
+    name: "Cándida A. Bidó",
+    credentials: "MPH",
+    photo: "candida-bido.jpg",
+    affiliations: communityExpertAffiliations,
+    bio: [],
+  },
+  {
+    name: "Beverly McNeely",
+    photo: "beverly-mcneely.jpg",
+    affiliations: communityExpertAffiliations,
+    bio: [],
+  },
+];
+
 export type ResourceImage = { src: string; alt: string; width: number; height: number };
 
 export type Resource = {

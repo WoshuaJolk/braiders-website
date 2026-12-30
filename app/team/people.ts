@@ -125,6 +125,16 @@ export const experts: Expert[] = [
       "Jason Cohen, MD, is an Assistant Professor of Neurology and Psychiatry at Albert Einstein College of Medicine and Montefiore Medical Center in the Bronx, NY. He is based at the Montefiore Center for the Aging Brain, where he is part of a multidisciplinary team working to diagnose and manage cognitive decline in older adults. He is the Site Director for Education, and teaches health professionals and the public about dementia-related topics. He is passionate about working with the community and sharing accurate information to empower patients and caregivers. He is on the Medical Advisory Board for the Lewy Body Dementia Resource Center and collaborates with the Alzheimer's Association. Dr. Cohen's research interests include cognitive decline in Frontotemporal Dementia.",
     ],
   },
+  {
+    name: "Paola Ogando",
+    expertise: "Alzheimer’s Care & Social Work",
+    photo: "paola-ogando.jpg",
+    affiliations: [
+      { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Program Director of Social Work and Patient Care Coordinator" },
+      { place: "JASA", role: "Program Director, Health Services" },
+    ],
+    bio: [],
+  },
 ];
 
 // Photo filenames are independent of display names and credentials. Use null until a photo is available.
