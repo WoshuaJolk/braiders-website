@@ -48,7 +48,7 @@ export default function TeamPage() {
       <section className="team-group">
         <h2>Students</h2>
         <ul className="students">
-          {students.map(({ name, photo, school, year }) => (
+          {students.map(({ name, photo, school, year, residency }) => (
             <li key={name}>
               {photo ? (
                 <Image src={`/images/team/${photo}`} alt="" width={132} height={132} />
@@ -59,6 +59,7 @@ export default function TeamPage() {
               )}
               <h3>{name}</h3>
               <p>{school}<br />{year}</p>
+              {residency && <p>{residency}</p>}
             </li>
           ))}
         </ul>
