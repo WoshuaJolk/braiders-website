@@ -1,0 +1,522 @@
+/* Our BRAIDers, team, model, scholarship and tutorial pages */
+.page-intro, .model-step {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: clamp(32px, 6vw, 96px);
+  align-items: center;
+}
+
+.page-intro img, .model-step img, .model-overview img {
+  width: 100%;
+  height: auto;
+}
+
+.page-intro img[src*=".jpg"] {
+  border-radius: 17px;
+}
+
+.page-intro .about-copy, .page-copy {
+  margin-top: 24px;
+}
+
+.page-copy {
+  max-width: 46em;
+}
+
+.page-intro .button, .page-intro .text-link {
+  margin-top: 26px;
+}
+
+.about-copy a:not(.button, .text-link), .related a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* People */
+.people {
+  margin-top: 40px;
+  border-top: 1px solid var(--rule);
+}
+
+.meet {
+  display: grid;
+  grid-template-columns: 168px 1fr;
+  gap: clamp(22px, 3.5vw, 52px);
+  padding-block: 36px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.meet > img, .students img {
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.affiliations {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  line-height: 1.45;
+}
+
+.affiliations li + li {
+  margin-top: 4px;
+}
+
+.affiliations strong {
+  color: var(--ink);
+  font-weight: 620;
+}
+
+.affiliations strong::after {
+  content: ",";
+}
+
+.bio {
+  margin-top: 14px;
+  max-width: 48em;
+}
+
+.bio p + p {
+  margin-top: 0.9em;
+}
+
+.bio-excerpt p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+
+.bio button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin-top: 4px;
+  color: var(--blue);
+  font-size: 1rem;
+  font-weight: 620;
+}
+
+.bio button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.bio button svg {
+  transition: transform 180ms;
+}
+
+.bio button[aria-expanded=true] svg {
+  transform: rotate(45deg);
+}
+
+.meet .text-link {
+  margin-top: 8px;
+}
+
+.team-group, .publications, .model-overview, .thanks {
+  margin-top: var(--section-space);
+}
+
+.team-group h2, .publications h2, .model-step h2, .model-overview h2, .thanks h2 {
+  font-size: clamp(2.1rem, 3.2vw, 3.1rem);
+}
+
+.team-group .people {
+  margin-top: 26px;
+}
+
+.students {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 38px 28px;
+}
+
+.students h3 {
+  font-size: 1.45rem;
+  margin: 16px 0 6px;
+}
+
+.students p {
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+/* Profile: an introduction beside the resources, or a compact header above them */
+.profile {
+  padding-top: clamp(28px, 3vw, 44px);
+}
+
+.profile .back-link {
+  margin-bottom: 28px;
+}
+
+.profile-columns {
+  display: grid;
+  grid-template-columns: minmax(250px, 310px) 1fr;
+  gap: clamp(36px, 5vw, 76px);
+  align-items: start;
+}
+
+.profile-intro img {
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  margin-bottom: 20px;
+}
+
+.profile .profile-intro h1 {
+  font-size: clamp(2rem, 2.7vw, 2.6rem);
+}
+
+.profile-intro .affiliations, .profile-intro .bio {
+  font-size: 1rem;
+}
+
+.profile-intro .bio-excerpt p {
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+}
+
+.resources-heading:has(h2) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-bottom: 22px;
+}
+
+.resources-heading h2 {
+  font-size: clamp(1.9rem, 2.7vw, 2.6rem);
+}
+
+.resources-heading h2 + .tutorial {
+  margin: 0;
+}
+
+.profile .resource-entry .photo {
+  width: clamp(120px, 12vw, 170px);
+}
+
+.profile .resource-entry h2 {
+  font-size: clamp(1.45rem, 1.9vw, 1.85rem);
+}
+
+.profile .resource-list li {
+  padding-block: 20px;
+}
+
+@media (max-width: 1200px) {
+  .profile-columns {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .profile-intro {
+    display: grid;
+    grid-template-columns: 84px 1fr;
+    gap: 0 18px;
+    align-items: center;
+  }
+
+  .profile-intro img {
+    width: 84px;
+    height: 84px;
+    margin: 0;
+  }
+
+  .profile .profile-intro h1 {
+    font-size: 1.9rem;
+  }
+
+  .profile-intro .bio {
+    grid-column: span 2;
+  }
+
+  .profile-intro .bio-excerpt p {
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+}
+
+@media (max-width: 700px) {
+  .profile {
+    padding-top: 22px;
+  }
+
+  .profile .back-link {
+    margin-bottom: 18px;
+  }
+
+  .profile .resource-entry .photo {
+    width: 100%;
+  }
+}
+
+/* Model */
+.model-step {
+  margin-top: var(--section-space);
+  grid-template-columns: 1fr 1fr;
+}
+
+.model-step:nth-of-type(even) img {
+  order: -1;
+}
+
+.model-step h2 + p {
+  margin-top: 20px;
+}
+
+.model-overview {
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.model-overview h2 {
+  text-align: center;
+  max-width: 18em;
+  margin: 0 auto 32px;
+}
+
+.footnote {
+  margin-top: 28px;
+  font-size: 0.9rem;
+}
+
+sup {
+  line-height: 0;
+}
+
+.more-about {
+  margin-top: var(--section-space);
+}
+
+.more-about h2 {
+  font-size: clamp(2.1rem, 3.2vw, 3.1rem);
+  margin-bottom: 22px;
+}
+
+.more-about a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+  border-top: 1px solid var(--rule);
+  color: var(--blue);
+  font-size: 1.25rem;
+  font-weight: 620;
+}
+
+.more-about a:last-child {
+  border-bottom: 1px solid var(--rule);
+}
+
+.more-about a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* Contact */
+.contact-options {
+  list-style: none;
+  padding: 0;
+  margin: 44px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.contact-options li {
+  background: var(--tint);
+  border-radius: 17px;
+  padding: 30px;
+}
+
+.contact-options svg {
+  color: var(--dark-gold);
+}
+
+.contact-options h2 {
+  font-size: 1.9rem;
+  margin: 16px 0 10px;
+}
+
+.contact-options a {
+  color: var(--blue);
+  font-size: 1.25rem;
+  font-weight: 620;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+/* The footer repeats these details on every other page. */
+body:has(.contact-page) #get-involved {
+  display: none;
+}
+
+@media (max-width: 930px) {
+  .contact-options {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* Scholarship */
+.publications ul {
+  list-style: none;
+  padding: 0;
+  margin: 26px 0 0;
+  border-top: 1px solid var(--rule);
+}
+
+.publications li {
+  padding-block: 26px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.publications h3 {
+  font-size: clamp(1.3rem, 1.7vw, 1.6rem);
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  max-width: 40em;
+  margin-bottom: 10px;
+  text-wrap: pretty;
+}
+
+.publications h3 a {
+  color: var(--blue);
+}
+
+.publications h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.publications h3 svg {
+  display: inline-block;
+}
+
+.posters li {
+  display: grid;
+  grid-template-columns: 1fr minmax(220px, 360px);
+  gap: 40px;
+  align-items: center;
+}
+
+.posters img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+
+/* Tutorial */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: var(--section-space) 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: clamp(24px, 3vw, 48px);
+}
+
+.steps li {
+  counter-increment: step;
+  border-top: 1px solid var(--rule);
+  padding-top: 22px;
+}
+
+.steps li::before {
+  content: "Step " counter(step);
+  color: var(--blue);
+  font-weight: 620;
+}
+
+.steps h2 {
+  font-size: clamp(1.6rem, 2.2vw, 2.1rem);
+  margin: 8px 0 12px;
+}
+
+.thanks {
+  max-width: 50em;
+}
+
+.thanks h2 {
+  margin-bottom: 18px;
+}
+
+/* Infographics and articles */
+.resource-body, .related {
+  margin-top: 22px;
+}
+
+.resource-pages {
+  margin-top: 48px;
+}
+
+.resource-pages h2 {
+  font-size: clamp(1.6rem, 2.2vw, 2.1rem);
+  margin-bottom: 18px;
+}
+
+.resource-pages > div {
+  display: grid;
+  gap: 20px;
+}
+
+.resource-pages .portrait-pages {
+  grid-template-columns: 1fr 1fr;
+}
+
+.resource-pages img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
+
+@media (max-width: 800px) {
+  .page-intro, .model-step, .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .model-step:nth-of-type(even) img {
+    order: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .meet {
+    grid-template-columns: 84px 1fr;
+    gap: 18px;
+    padding-block: 28px;
+  }
+
+  .meet > img {
+    width: 84px;
+    height: 84px;
+  }
+
+  .students {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 18px;
+  }
+
+  .students img {
+    width: 104px;
+    height: 104px;
+  }
+
+  .resource-pages .portrait-pages, .posters li {
+    grid-template-columns: 1fr;
+  }
+}

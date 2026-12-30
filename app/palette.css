@@ -1,0 +1,13 @@
+/* Shared by the site and the static social cards. */
+:root {
+  --paper: #ffffff;
+  --navy: #060630;
+  --ink: #112e47;
+  --body: #354b5b;
+  --blue: #155b7a;
+  --light-blue: #6796b4;
+  --gold: #e6a339;
+  --dark-gold: #c17b19;
+  --tint: #f1f6f9;
+  --rule: #d9e4eb;
+}

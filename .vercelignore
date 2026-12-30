@@ -1,0 +1,4 @@
+.env*
+*.tsbuildinfo
+AGENTS.md
+README.md
