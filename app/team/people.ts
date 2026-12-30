@@ -62,7 +62,6 @@ export const students = [
   { name: "Noah Jacobs", school: einstein, year: "MSTP Class of 2032" },
   { name: "Katherine Wang", school: einstein, year: "MD Class of 2028" },
   { name: "Shubarna Akhter", school: einstein, year: "MD Class of 2026" },
-  { name: "Andrew Peck", school: einstein, year: "MD Class of 2026" },
   { name: "Christa Farris", school: "Quinnipiac University", year: "Class of 2025" },
   { name: "James Campanella", school: einstein, year: "Class of 2028" },
   { name: "Caroline Gutierrez", school: "CUNY Hunter College", year: "Class of 2024" },
