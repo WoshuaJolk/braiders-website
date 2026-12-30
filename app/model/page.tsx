@@ -90,6 +90,7 @@ export default function ModelPage() {
       <nav className="more-about" aria-label="More about BRAID">
         <h2>More about BRAID</h2>
         <Link href="/team">Meet our team <ArrowRight size={22} /></Link>
+        <Link href="/experts">Meet our experts <ArrowRight size={22} /></Link>
         <Link href="/scholarship">Read our research <ArrowRight size={22} /></Link>
         <Link href="/#faq">Common questions <ArrowRight size={22} /></Link>
       </nav>

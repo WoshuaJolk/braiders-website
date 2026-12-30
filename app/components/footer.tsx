@@ -23,6 +23,7 @@ export function Footer() {
           <nav aria-label="Footer">
             <Link href="/model">About BRAID</Link>
             <Link href="/team">Our Team</Link>
+            <Link href="/experts">Our Experts</Link>
             <Link href="/braiders">Our BRAIDers</Link>
             <Link href="/resources">Health Resources</Link>
             <Link href="/scholarship">Scholarship</Link>

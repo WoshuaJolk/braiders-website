@@ -87,6 +87,7 @@ function Cards({ palette }: { palette: string }) {
         <Card id="braiders" title="Our BRAIDers" />
         <Card id="model" title="The BRAID model" />
         <Card id="team" title="Meet our team." />
+        <Card id="experts" title="Meet our experts." />
         <Card id="scholarship" title="Scholarship" />
         <Card id="tutorial" title="How to share resources" />
         <Card id="contact" title="Contact us" />

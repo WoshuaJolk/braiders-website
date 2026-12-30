@@ -17,7 +17,7 @@ npm run cards    # regenerate the social cards in public/og (needs Chrome)
 ## Content
 
 - `app/content.ts`: BRAIDers, resources, and which resources each BRAIDer shares. Set `listed: false` to keep someone out of the directory, search engines and sitemap while their page still works.
-- `app/team/people.ts`: team leaders, facilitators and students.
+- `app/team/people.ts`: team leaders, facilitators, experts and students.
 - `app/scholarship/publications.ts`: published papers.
 
 Run `npm run cards` after adding a BRAIDer or resource.

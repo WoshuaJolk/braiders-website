@@ -4,7 +4,7 @@ import test from "node:test";
 import { braiders, resources, resourcePath, resourcesFor, sharePath } from "../app/content";
 import sitemap from "../app/sitemap";
 import { resourceMetadata, site } from "../app/social";
-import { facilitators, leaders, students } from "../app/team/people";
+import { experts, facilitators, leaders, students } from "../app/team/people";
 
 test("previews retain the BRAIDer and the distinction between profile and shared links", () => {
   for (const person of braiders) {
@@ -23,7 +23,7 @@ test("previews retain the BRAIDer and the distinction between profile and shared
 });
 
 test("each page and personalized resource has a static card, only public pages appear in the sitemap", () => {
-  const pages = ["resources", "braiders", "model", "team", "scholarship", "tutorial", "contact"];
+  const pages = ["resources", "braiders", "model", "team", "experts", "scholarship", "tutorial", "contact"];
   const ids = ["home", ...pages, ...resources.map(r => r.id)];
   const paths = ["/", ...pages.map(id => "/" + id), ...resources.map(r => resourcePath(r.id))];
   for (const person of braiders) {
@@ -41,7 +41,7 @@ test("every image named in the content exists", () => {
       `/images/resources/${id}.png`, ...images.flatMap(({ pages }) => pages.map(({ src }) => src)),
     ]),
     ...braiders.flatMap(({ photo }) => photo ? `/images/leaders/${photo}` : []),
-    ...[...leaders, ...facilitators].map(({ photo }) => `/images/team/${photo}`),
+    ...[...leaders, ...facilitators, ...experts].map(({ photo }) => `/images/team/${photo}`),
     ...students.map(({ name }) => `/images/team/${name.toLowerCase().replace(" ", "-")}.jpg`),
   ];
   for (const image of images) assert.ok(existsSync("public" + image), image);

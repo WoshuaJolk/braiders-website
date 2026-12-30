@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
       { source: "/ingridpeart2", destination: "/ip001", permanent: true },
       { source: "/jasminedavila", destination: "/jd003", permanent: true },
       { source: "/ourbraiders", destination: "/braiders", permanent: true },
+      { source: "/our-experts", destination: "/experts", permanent: true },
       { source: "/ourteam", destination: "/team", permanent: true },
       { source: "/resource/:topic", destination: "/resources/:topic", permanent: true },
       { source: "/forbraiders/tutorial", destination: "/tutorial", permanent: true },

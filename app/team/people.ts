@@ -50,6 +50,74 @@ export const facilitators: Member[] = [
 
 const einstein = "Albert Einstein College of Medicine";
 
+// Guest speakers, shown on /experts.
+export const experts: Member[] = [
+  {
+    name: "Paola Filigrana, PhD",
+    photo: "paola-filigrana.jpg",
+    affiliations: [{ place: `${einstein}, Department of Epidemiology and Population Health`, role: "Research Assistant Professor" }],
+    bio: [
+      "Dr. Filigrana studies modifiable risk factors, life-course epidemiology, brain health, and cardiovascular health.",
+      "Dr. Filigrana is an epidemiologist interested in understanding how modifiable risk factors across a person’s lifespan influence brain health and cardiovascular health.",
+    ],
+  },
+  {
+    name: "Sri Raj, PhD, MA (Oxon)",
+    photo: "sri-raj.jpg",
+    affiliations: [{ place: einstein, role: "Assistant Professor of Genetics" }],
+    bio: [
+      "Dr. Raj is a population geneticist and anthropologist who is an Assistant Professor in the Department of Genetics at the Albert Einstein College of Medicine. Her research focuses on how genetic and environmental variation contributes to health and disease risks in ethnically diverse humans. She completed an undergraduate degree at the University of Oxford, a PhD at the University of Cambridge, and a postdoctoral fellowship at Cornell University. She joined the faculty at Albert Einstein in 2021.",
+      "At Einstein, she has oriented her research towards understanding the genetic diversity of people in the Bronx, and works with Bronx communities to help them understand their own genetic disease risks.",
+    ],
+  },
+  {
+    name: "Carmen Isasi",
+    photo: "carmen-isasi.jpg",
+    affiliations: [{ place: einstein, role: "Professor of Epidemiology & Population Health and Pediatrics" }],
+    bio: [
+      "Carmen Isasi, MD, PhD is Professor of Epidemiology & Population Health and Pediatrics at Albert Einstein College of Medicine, and a lead investigator with the Hispanic Community Health Study/Study of Latinos (HCHS/SOL). Her research focuses on understanding how early life factors and risk factors over the life span influence adult CVD, diabetes, and aging.",
+    ],
+  },
+  {
+    name: "Shitij Arora",
+    photo: "shitij-arora.jpg",
+    affiliations: [{ place: "Department of Hospital Medicine", role: "Attending Physician" }],
+    bio: [],
+  },
+  {
+    name: "Hauchie Pang, MD, MPH",
+    photo: "hauchie-pang.jpg",
+    affiliations: [
+      { place: "Family Care Center at Montefiore", role: "Assistant Medical Director" },
+      { place: "Ambulatory Quality Improvement Curriculum for the Montefiore Internal Medicine Residency Program", role: "Director" },
+    ],
+    bio: [
+      "Hauchie Pang, MD, MPH is Assistant Medical Director of the Family Care Center at Montefiore, Assistant Professor of Medicine at Montefiore Einstein, and Director of the Ambulatory Quality Improvement Curriculum for the Montefiore Internal Medicine Residency Program.",
+      "Dr. Pang obtained her Bachelor of Arts in Health and Societies and a Masters of Public Health at the University of Pennsylvania. She then went on to complete her Doctor of Medicine at the Herbert Wertheim College of Medicine at Florida International University. Afterwards, she came to New York, where she completed her Internal Medicine residency at Montefiore Medical Center in New York and also served as Chief Resident.",
+      "Her clinical interests include medical education, quality and performance improvement, and creating longitudinal relationships in primary care.",
+    ],
+  },
+  {
+    name: "Jessica Zwerling, MD, MS",
+    photo: "jessica-zwerling.jpg",
+    affiliations: [
+      { place: "Montefiore Einstein", role: "Director of the Center of Excellence for Alzheimer’s Disease" },
+      { place: einstein, role: "Professor of Neurology and Psychiatry" },
+    ],
+    bio: [
+      "Dr. Zwerling is a Professor in the Saul R. Korey Department of Neurology and a Professor in Psychiatry at the Albert Einstein College of Medicine. She is the Director of the Center of Excellence for Alzheimer’s Disease at Montefiore-Einstein. Dr. Zwerling’s clinical focus is on identifying risk factors for cognitive decline and dementia, as well as factors that promote successful aging. She conducts research on optimizing healthcare delivery systems and promoting health equity, the results of which have been published in numerous peer-reviewed journals. Her pioneered community based organization integrated model of care has been replicated across other health care systems. She is an international expert and serves as an advisor on many panels focused on neurodegenerative disease recognition and management, as well as clinical trials.",
+    ],
+  },
+  {
+    name: "Jason Cohen, MD",
+    photo: "jason-cohen.jpg",
+    affiliations: [{ place: einstein, role: "Assistant Professor of Neurology and Psychiatry" }],
+    bio: [
+      "Jason Cohen, MD, is an Assistant Professor of Neurology and Psychiatry at Albert Einstein College of Medicine and Montefiore Medical Center in the Bronx, NY. He is based at the Montefiore Center for the Aging Brain, where he is part of a multidisciplinary team working to diagnose and manage cognitive decline in older adults. He is the Site Director for Education, and teaches health professionals and the public about dementia-related topics. He is passionate about working with the community and sharing accurate information to empower patients and caregivers. He is on the Medical Advisory Board for the Lewy Body Dementia Resource Center and collaborates with the Alzheimer's Association. Dr. Cohen's research interests include cognitive decline in Frontotemporal Dementia.",
+    ],
+  },
+];
+
 // Photos live at /images/team/first-last.jpg.
 export const students = [
   { name: "Sarah Jacobs", school: einstein, year: "MD Class of 2025" },

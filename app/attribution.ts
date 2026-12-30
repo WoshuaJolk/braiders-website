@@ -7,7 +7,7 @@ type Page = {
 };
 
 const pages = new Map<string, Page>();
-for (const path of ["/", "/old-home", "/braiders", "/model", "/team", "/scholarship", "/tutorial", "/contact"]) pages.set(path, { source: "site" });
+for (const path of ["/", "/old-home", "/braiders", "/model", "/team", "/experts", "/scholarship", "/tutorial", "/contact"]) pages.set(path, { source: "site" });
 pages.set("/resources", { source: "library" });
 for (const { id } of resources) {
   pages.set(resourcePath(id), { source: "library", resource_id: id });
