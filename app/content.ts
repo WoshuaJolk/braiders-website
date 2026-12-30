@@ -184,21 +184,33 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
   },
   {
     name: "Beverly McNeely",
-    photo: "beverly-mcneely-centered.jpg",
+    photo: "beverly-mcneely-portrait.jpg",
     affiliations: communityExpertAffiliations,
     bio: [
-      "Beverly McNeely taught mathematics in New York City public schools for 26 years before retiring in 2015. In 2005, her mother was diagnosed with dementia shortly before turning 90.",
-      "Beverly and her sister shared caregiving duties outside work, with a home health aide assisting during the day. Caring for her mother through her final three years inspired Beverly, a mother and grandmother, to join BRAID and support other families navigating dementia.",
+      "I retired in 2015 after a rewarding 26-year career as a mathematics teacher with the New York City Department of Education. As the youngest of five sisters, family has always been at the center of my life and values.",
+      "In 2005, my mother was diagnosed with dementia shortly before her 90th birthday. When she could no longer live independently, my fourth sister and I became her primary caregivers. While both of us maintained full-time careers outside of healthcare, we worked together to ensure our mother received around-the-clock care. We hired a home health aide during the day and personally shared caregiving responsibilities during the remaining hours, providing support, companionship, and care throughout her journey.",
+      "My caregiving experience profoundly shaped my understanding of the challenges and rewards that families face when supporting a loved one with dementia. After caring for my mother during the final three years of her life while balancing my roles as an educator, mother of two, and grandmother of two, I joined BRAID to share my story, connect with others, and help support caregivers navigating similar experiences.",
     ],
   },
   {
     name: "Gladys Baez",
     credentials: "LPN",
-    photo: "gladys-baez.jpg",
+    photo: "gladys-baez-portrait.jpg",
     affiliations: communityExpertAffiliations,
     bio: [
-      "Gladys Baez is a retired licensed practical nurse with a degree in community health education. Her career spans over 45 years of geriatric care in hospitals, long-term care facilities and community programs.",
-      "Through JASA and community partnerships, she continues to advocate for older adults, offering health education and promoting self-care, community involvement and healthy aging.",
+      "Gladys Baez, LPN, is a licensed practical nurse with a degree in Community Health Education and more than 45 years of experience serving older adults in hospital, long-term care, and community settings. Throughout her distinguished career, she specialized in geriatric care, dedicating herself to improving the health, well-being, and quality of life of seniors.",
+      "Although now retired, Gladys remains deeply committed to her passion for advocacy, education, and raising awareness on behalf of older adults. Through her involvement with J.A.S.A. Senior Center, she has continued to give back to her community by participating in health education classes, presentations, and projects designed to support and empower seniors.",
+      "Driven by a belief in the importance of education, self-care, and community engagement, Gladys works to encourage older adults to take an active role in their health and wellness. She is honored to collaborate with community partners and fellow advocates to enhance the lives of seniors and strengthen resources that support healthy aging.",
+    ],
+  },
+  {
+    name: "Liz Marcia Auguiste",
+    credentials: "MBA",
+    photo: "liz-marcia-auguiste.jpg",
+    affiliations: communityExpertAffiliations,
+    bio: [
+      "Liz Marcia Auguiste is a purpose coach, educator, speaker, and business strategist whose mission is to help individuals discover and fulfill their God-given purpose. Guided by the mantra, “Live life on purpose for a purpose,” she brings more than ten years of teaching experience and serves as a certified Hospitality Department Trainer with the American Hotel & Lodging Educational Institute (AHLEI). Liz holds a Postgraduate Diploma in Hospitality Management, a Bachelor’s Degree in Technical Management with a concentration in Hospitality, an MBA, and is currently pursuing a doctorate in Strategic Leadership.",
+      "Passionate about service and community engagement, Liz is a Community Ambassador for the National Breast Cancer Foundation and supports BRAID initiatives that promote dementia awareness, education, and compassionate community support. She is also the author of the forthcoming motivational book Moments in Time and Believing the Impossible. Inspired by her personal experience with Bell’s Palsy, her Smile Again Project reflects her commitment to resilience, hope, and helping others live intentionally while creating a meaningful and lasting impact.",
     ],
   },
 ];
