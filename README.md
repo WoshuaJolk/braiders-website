@@ -2,6 +2,8 @@
 
 The website for BRAID (Bridging Research, Accurate Information, & Dialogue), at [braiders.org](https://braiders.org). It's built with Next.js and hosted on Vercel.
 
+**This repository is public.** Anyone can read its files and history, so never add private documents, passwords or personal contact details.
+
 ## Development
 
 ```bash
