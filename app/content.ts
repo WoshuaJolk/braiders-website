@@ -180,7 +180,11 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
     credentials: "MPH",
     photo: "candida-bido-centered.webp",
     affiliations: communityExpertAffiliations,
-    bio: [],
+    bio: [
+      "Cándida A. Bidó, MPH, is a dedicated community advocate and resident of the Town of Crawford in Orange County, New York. Through volunteerism, advocacy, and community engagement, she works to amplify the voices of Spanish-speaking residents in Orange County and Latino communities across the United States. Her work reflects a longstanding commitment to equity, inclusion, community empowerment, and reducing structural barriers that affect communities.",
+      "Before retiring, Cándida A. Bidó served for 23 years as an Administrative Community Relations Specialist with the New York City Department of Health and Mental Hygiene. During her career, she supported emergency response efforts through the Office of Emergency Preparedness and Response and Incident Command Center. She continues to advocate for communities to be represented, respected, and valued as meaningful stakeholders and partners.",
+      "For the past two years, Mrs. Bidó has received training through the Montefiore Office of Community and Population Health in the Bridging Research, Accurate Information & Dialogue (BRAID) Alzheimer’s Conversation Circle. Through this work, she supports community conversations focused on Alzheimer’s disease and dementia and contributes to building healthier and better-informed communities. Cándida’s commitment to Alzheimer’s education and community engagement is also deeply personal. Drawing on her lived experience caring for her mother, who lived with Alzheimer’s disease, Cándida brings compassion, understanding, and a firsthand perspective to conversations that support individuals, families, and caregivers affected by Alzheimer’s disease and dementia.",
+    ],
   },
   {
     name: "Beverly McNeely",
