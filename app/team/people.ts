@@ -56,7 +56,7 @@ type Expert = Member & { expertise: string };
 export const experts: Expert[] = [
   {
     name: "Paola Filigrana, PhD",
-    expertise: "Brain & Cardiovascular Health",
+    expertise: "Dementia in Latinos",
     photo: "paola-filigrana.jpg",
     affiliations: [{ place: `${einstein}, Department of Epidemiology and Population Health`, role: "Research Assistant Professor" }],
     bio: [
