@@ -34,8 +34,8 @@
 }
 
 /* People */
-/* Give the people pages a quieter, editorial introduction. */
-.people-page .lead {
+/* Give the people and About BRAID pages a quieter, editorial introduction. */
+:is(.people-page, .model-page) .lead {
   color: #39647b;
   font-family: var(--font-serif), Georgia, serif;
   font-style: italic;
@@ -45,7 +45,7 @@
   margin-top: 10px;
 }
 
-.people-page .page-copy, .people-page .page-intro .about-copy {
+.people-page .page-copy, :is(.people-page, .model-page) .page-intro .about-copy {
   font-size: clamp(1rem, 1.1vw, 1.0625rem);
   line-height: 1.6;
   margin-top: 16px;
@@ -365,6 +365,11 @@
 
 .model-step:nth-of-type(even) img {
   order: -1;
+}
+
+.model-page .model-step .about-copy {
+  font-size: clamp(1rem, 1.1vw, 1.0625rem);
+  line-height: 1.6;
 }
 
 .model-step h2 + p {

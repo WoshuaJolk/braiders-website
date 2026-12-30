@@ -50,19 +50,18 @@ const steps = [
 
 export default function ModelPage() {
   return (
-    <div className="container interior">
+    <div className="container interior model-page">
       <PageIntro
         title="The BRAID model"
         lead="BRAID stands for Bridging Research, Accurate Information, and Dialogue"
         image={{ src: "/images/model/conversation-circle.png", width: 861, height: 738, alt: "People sitting in a circle, talking" }}
       >
         <p>
-          BRAID is an evidence-based biphasic model developed at the Albert Einstein
-          College of Medicine. The model closely aligns with best practices in
-          trustbuilding.<sup><a href="#principles" aria-label="Footnote 1">1</a></sup>{" "}
-          The model represents a unique collaboration where clinical researchers,
-          healthcare professionals, and community members come together to address
-          health concerns in the Bronx.
+          BRAID is an evidence-based, two-phase model developed at the Albert Einstein
+          College of Medicine. Aligned with best practices in trust building,
+          <sup><a href="#principles" aria-label="Footnote 1">1</a></sup>{" "}
+          BRAID brings clinical researchers, healthcare professionals, and community
+          members together to address health concerns in the Bronx.
         </p>
       </PageIntro>
       {steps.map(({ title, paragraphs, image }) => (
