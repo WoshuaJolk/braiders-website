@@ -94,7 +94,7 @@
   font-weight: 620;
 }
 
-.affiliations strong::after {
+.affiliations li:not(.role-only) strong::after {
   content: ",";
 }
 

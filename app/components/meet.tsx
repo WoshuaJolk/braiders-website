@@ -16,7 +16,7 @@ export function Affiliations({ items }: { items: Affiliation[] }) {
   if (!items.length) return null;
   return (
     <ul className="affiliations">
-      {items.map(({ place, role }) => <li key={place}><strong>{role}</strong> {place}</li>)}
+      {items.map(({ place, role }) => <li key={place} className={place ? undefined : "role-only"}><strong>{role}</strong>{place && ` ${place}`}</li>)}
     </ul>
   );
 }
