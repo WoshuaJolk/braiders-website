@@ -131,7 +131,7 @@ export const experts: Expert[] = [
 type Student = { name: string; photo: string | null; school: string; year: string; residency?: string };
 
 export const students: Student[] = [
-  { name: "Sarah Jacobs, MD", photo: "sarah-jacobs.jpg", school: einstein, year: "MD Class of 2025", residency: "Internal Medicine, Boston, MA" },
+  { name: "Sarah Jacobs, MD", photo: "sarah-jacobs.jpg", school: einstein, year: "MD Class of 2025", residency: "Internal Medicine, Massachusetts General Hospital, Boston, MA" },
   { name: "Nancy Yone, MD", photo: "nancy-yone.jpg", school: einstein, year: "MD Class of 2025", residency: "Internal Medicine, Baylor College of Medicine, Houston, TX" },
   { name: "Sarah McNeilly, MD", photo: "sarah-mcneilly.jpg", school: einstein, year: "MD Class of 2025", residency: "OBGYN, UPMC Magee-Womens Hospital, Pittsburgh, PA" },
   { name: "Phillip Chen, MD", photo: "phillip-chen.jpg", school: einstein, year: "MD Class of 2025", residency: "Primary Care & Social Internal Medicine, Montefiore Medical Center, Bronx, NY" },
