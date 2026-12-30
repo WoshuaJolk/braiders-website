@@ -1,4 +1,6 @@
-import { Meet } from "../components/meet";
+import Image from "next/image";
+import { Bio } from "../components/bio";
+import { Affiliations } from "../components/meet";
 import { pageMetadata } from "../social";
 import { experts } from "../team/people";
 
@@ -27,12 +29,20 @@ export default function ExpertsPage() {
           informed dialogue to support their eventual role as trusted messengers.
         </p>
       </div>
-      <section className="team-group" aria-label="Experts">
-        <div className="people">
-          {experts.map(({ photo, ...person }) => (
-            <Meet key={person.name} {...person} photo={`/images/team/${photo}`} />
-          ))}
-        </div>
+      <section className="team-group experts-grid" aria-label="Experts">
+        {experts.map(({ name, photo, expertise, affiliations, bio }) => (
+          <article key={name} className="expert-card">
+            <div className="expert-card-heading">
+              <Image src={`/images/team/${photo}`} alt="" width={112} height={112} />
+              <div>
+                <h2>{name}</h2>
+                <p className="expertise">{expertise}</p>
+              </div>
+            </div>
+            <Affiliations items={affiliations} />
+            {bio.length > 0 ? <Bio name={name} paragraphs={bio} /> : <p className="bio">Biography coming soon.</p>}
+          </article>
+        ))}
       </section>
     </div>
   );

@@ -51,9 +51,12 @@ export const facilitators: Member[] = [
 const einstein = "Albert Einstein College of Medicine";
 
 // Guest speakers, shown on /experts.
-export const experts: Member[] = [
+type Expert = Member & { expertise: string };
+
+export const experts: Expert[] = [
   {
     name: "Paola Filigrana, PhD",
+    expertise: "Brain & Cardiovascular Health",
     photo: "paola-filigrana.jpg",
     affiliations: [{ place: `${einstein}, Department of Epidemiology and Population Health`, role: "Research Assistant Professor" }],
     bio: [
@@ -63,6 +66,7 @@ export const experts: Member[] = [
   },
   {
     name: "Sri Raj, PhD, MA (Oxon)",
+    expertise: "Genomic Medicine",
     photo: "sri-raj.jpg",
     affiliations: [{ place: einstein, role: "Assistant Professor of Genetics" }],
     bio: [
@@ -72,6 +76,7 @@ export const experts: Member[] = [
   },
   {
     name: "Carmen Isasi",
+    expertise: "Cardiovascular Disease, Diabetes & Aging",
     photo: "carmen-isasi.jpg",
     affiliations: [{ place: einstein, role: "Professor of Epidemiology & Population Health and Pediatrics" }],
     bio: [
@@ -80,12 +85,14 @@ export const experts: Member[] = [
   },
   {
     name: "Shitij Arora",
+    expertise: "Hospital Medicine",
     photo: "shitij-arora.jpg",
     affiliations: [{ place: "Department of Hospital Medicine", role: "Attending Physician" }],
     bio: [],
   },
   {
     name: "Hauchie Pang, MD, MPH",
+    expertise: "Primary Care & Quality Improvement",
     photo: "hauchie-pang.jpg",
     affiliations: [
       { place: "Family Care Center at Montefiore", role: "Assistant Medical Director" },
@@ -99,6 +106,7 @@ export const experts: Member[] = [
   },
   {
     name: "Jessica Zwerling, MD, MS",
+    expertise: "Alzheimer’s Disease & Healthy Aging",
     photo: "jessica-zwerling.jpg",
     affiliations: [
       { place: "Montefiore Einstein", role: "Director of the Center of Excellence for Alzheimer’s Disease" },
@@ -110,6 +118,7 @@ export const experts: Member[] = [
   },
   {
     name: "Jason Cohen, MD",
+    expertise: "Cognitive Decline & Dementia",
     photo: "jason-cohen.jpg",
     affiliations: [{ place: einstein, role: "Assistant Professor of Neurology and Psychiatry" }],
     bio: [
