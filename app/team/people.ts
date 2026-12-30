@@ -145,5 +145,5 @@ export const students: Student[] = [
   { name: "James Campanella", photo: "james-campanella.jpg", school: einstein, year: "Class of 2028" },
   { name: "Caroline Gutierrez", photo: "caroline-gutierrez.jpg", school: "CUNY Hunter College", year: "Class of 2024" },
   { name: "Sofia Caballero", photo: "sofia-caballero.jpg", school: "Oberlin College", year: "Class of 2027" },
-  { name: "Maayan Rosenfield", photo: null, school: einstein, year: "Class of 2029" },
+  { name: "Maayan Rosenfield", photo: "maayan-rosenfield.png", school: einstein, year: "Class of 2029" },
 ];
