@@ -161,7 +161,7 @@ export const listedBraiders = braiders.filter(({ listed }) => listed);
 type DirectoryBraider = Pick<Braider, "name" | "credentials" | "affiliations" | "bio"> & { photo: string };
 
 const communityExpertAffiliations: Affiliation[] = [
-  { place: populationHealth, role: "BRAID Community Expert" },
+  { place: "", role: "BRAID Community Expert" },
 ];
 
 export const directoryOnlyBraiders: DirectoryBraider[] = [
@@ -170,20 +170,36 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
     credentials: "MBA",
     photo: "bart-bailey-headshot.webp",
     affiliations: communityExpertAffiliations,
-    bio: [],
+    bio: [
+      "Bart Bailey is the COO of Courage to Care Consultancy, a certified leadership coach and author of It’s in Our Bones. More than 25 years in business operations inform his work on inclusive workplaces, emotional intelligence and authentic leadership.",
+      "His family’s experience caring for his mother with Alzheimer’s disease has deepened his dedication to equity, empathy and open conversations about aging and caregiving.",
+    ],
   },
   {
     name: "Cándida A. Bidó",
     credentials: "MPH",
-    photo: "candida-bido-headshot.webp",
+    photo: "candida-bido-centered.webp",
     affiliations: communityExpertAffiliations,
     bio: [],
   },
   {
     name: "Beverly McNeely",
-    photo: "beverly-mcneely.jpg",
+    photo: "beverly-mcneely-centered.jpg",
     affiliations: communityExpertAffiliations,
-    bio: [],
+    bio: [
+      "Beverly McNeely taught mathematics in New York City public schools for 26 years before retiring in 2015. In 2005, her mother was diagnosed with dementia shortly before turning 90.",
+      "Beverly and her sister shared caregiving duties outside work, with a home health aide assisting during the day. Caring for her mother through her final three years inspired Beverly, a mother and grandmother, to join BRAID and support other families navigating dementia.",
+    ],
+  },
+  {
+    name: "Gladys Baez",
+    credentials: "LPN",
+    photo: "gladys-baez.jpg",
+    affiliations: communityExpertAffiliations,
+    bio: [
+      "Gladys Baez is a retired licensed practical nurse with a degree in community health education. Her career spans over 45 years of geriatric care in hospitals, long-term care facilities and community programs.",
+      "Through JASA and community partnerships, she continues to advocate for older adults, offering health education and promoting self-care, community involvement and healthy aging.",
+    ],
   },
 ];
 
