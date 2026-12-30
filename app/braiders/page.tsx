@@ -12,20 +12,15 @@ export const metadata = pageMetadata({
 
 export default function BraidersPage() {
   return (
-    <div className="container interior">
+    <div className="container interior people-page">
       <h1>Meet our BRAIDers.</h1>
       <p className="lead">Introducing our incredible community experts and leaders.</p>
       <div className="about-copy page-copy">
         <p>
-          “BRAIDers” are trusted leaders within their communities, who bring a wealth
-          of knowledge, experience, and cultural understanding to our collaborative
-          efforts.
-        </p>
-        <p>
-          As experts in what matters most to the voices they represent, BRAIDers
-          dialogue with clinicians and scientists around health issues. The insights
-          and guidance they share are essential in codesigning and delivering timely,
-          accurate, and culturally relevant health information to their communities.
+          BRAIDers are trusted community leaders who bring knowledge, lived experience, and
+          cultural understanding to conversations with clinicians and scientists. Together,
+          they co-design and share timely, accurate, and culturally relevant health information
+          with their communities.
         </p>
       </div>
       <h2 className="visually-hidden">Our BRAIDers</h2>

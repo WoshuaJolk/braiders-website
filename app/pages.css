@@ -34,6 +34,31 @@
 }
 
 /* People */
+/* Give the people pages a quieter, editorial introduction. */
+.people-page .lead {
+  color: #39647b;
+  font-family: var(--font-serif), Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.4rem, 2.1vw, 1.8rem);
+  line-height: 1.3;
+  margin-top: 10px;
+}
+
+.people-page .page-copy, .people-page .page-intro .about-copy {
+  font-size: clamp(1rem, 1.1vw, 1.0625rem);
+  line-height: 1.6;
+  margin-top: 16px;
+}
+
+.people-page .page-copy {
+  max-width: 52rem;
+}
+
+.people-page > .people, .people-page > .experts-grid {
+  margin-top: 32px;
+}
+
 .people {
   margin-top: 40px;
   border-top: 1px solid var(--rule);

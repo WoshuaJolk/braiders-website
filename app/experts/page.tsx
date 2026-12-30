@@ -14,19 +14,14 @@ export const metadata = pageMetadata({
 
 export default function ExpertsPage() {
   return (
-    <div className="container interior">
+    <div className="container interior people-page">
       <h1>Meet our experts.</h1>
-      <p className="lead">Introducing our experienced guest speakers.</p>
+      <p className="lead">Bringing science and community together.</p>
       <div className="about-copy page-copy">
         <p>
-          Researchers, clinicians, and more have brought their expertise to our conversation
-          circles. Coming from a diverse array of careers, our experts contribute their
-          experience, knowledge, and support to the BRAID community.
-        </p>
-        <p>
-          Our wide variety of invited guests provide our BRAIDers with reassurance and support.
-          With their guidance, BRAIDers are able to have their questions answered and partake in
-          informed dialogue to support their eventual role as trusted messengers.
+          Our clinicians, researchers, and guest speakers share their expertise through
+          BRAID conversation circles, answering questions and engaging in meaningful
+          dialogue with our community leaders.
         </p>
       </div>
       <section className="team-group experts-grid" aria-label="Experts">

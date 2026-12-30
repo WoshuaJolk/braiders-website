@@ -21,7 +21,7 @@ const groups = [
 
 export default function TeamPage() {
   return (
-    <div className="container interior">
+    <div className="container interior people-page">
       <PageIntro
         title="Meet our team."
         lead="An interdisciplinary group dedicated to partnering with the community"
