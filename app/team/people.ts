@@ -37,7 +37,7 @@ export const facilitators: Member[] = [
     ],
   },
   {
-    name: "Nereyda D. Franco, PMH",
+    name: "Nereyda D. Franco, MPH",
     photo: "nereyda-franco.jpg",
     affiliations: [
       { place: "Montefiore Office of Community and Population Health", role: "Senior Health Educator" },
