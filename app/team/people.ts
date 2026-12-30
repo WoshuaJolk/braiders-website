@@ -65,8 +65,8 @@ export const experts: Expert[] = [
     ],
   },
   {
-    name: "Sri Raj, PhD, MA (Oxon)",
-    expertise: "Genomic Medicine",
+    name: "Sri Raj, PhD, MA",
+    expertise: "Genomics",
     photo: "sri-raj.jpg",
     affiliations: [{ place: einstein, role: "Assistant Professor of Genetics" }],
     bio: [
@@ -75,7 +75,7 @@ export const experts: Expert[] = [
     ],
   },
   {
-    name: "Carmen Isasi",
+    name: "Carmen Isasi, PhD",
     expertise: "Cardiovascular Disease, Diabetes & Aging",
     photo: "carmen-isasi.jpg",
     affiliations: [{ place: einstein, role: "Professor of Epidemiology & Population Health and Pediatrics" }],
@@ -84,15 +84,15 @@ export const experts: Expert[] = [
     ],
   },
   {
-    name: "Shitij Arora",
+    name: "Shitij Arora, MD",
     expertise: "Hospital Medicine",
     photo: "shitij-arora.jpg",
     affiliations: [{ place: "Department of Hospital Medicine", role: "Attending Physician" }],
     bio: [],
   },
   {
-    name: "Hauchie Pang, MD, MPH",
-    expertise: "Primary Care & Quality Improvement",
+    name: "Hauchie Pang, MD",
+    expertise: "Primary Care, Vaccinations",
     photo: "hauchie-pang.jpg",
     affiliations: [
       { place: "Family Care Center at Montefiore", role: "Assistant Medical Director" },
@@ -118,7 +118,7 @@ export const experts: Expert[] = [
   },
   {
     name: "Jason Cohen, MD",
-    expertise: "Cognitive Decline & Dementia",
+    expertise: "Alzheimer’s Disease, Dementia and Healthy Aging",
     photo: "jason-cohen.jpg",
     affiliations: [{ place: einstein, role: "Assistant Professor of Neurology and Psychiatry" }],
     bio: [
