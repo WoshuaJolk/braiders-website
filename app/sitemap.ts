@@ -4,7 +4,7 @@ import { site } from "./social";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
-    "/", "/model", "/team", "/experts", "/scholarship", "/braiders", "/resources", "/tutorial", "/contact",
+    "/", "/model", "/team", "/experts", "/scholarship", "/braiders", "/resources", "/tutorial", "/contact", "/events",
     ...listedBraiders.map(({ id }) => `/${id}`),
     ...resources.map(({ id }) => resourcePath(id)),
   ];

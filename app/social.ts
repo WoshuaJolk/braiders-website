@@ -33,7 +33,7 @@ export function pageMetadata({ path, title, description, card, alt }: Page): Met
 
 export const homeMetadata = pageMetadata({
   path: "/",
-  title: "BRAID | Bridging Research, Accurate Information, & Dialogue",
+  title: "BRAID | Building a Healthier Bronx Together",
   description: introduction,
   card: "home",
   alt: "Help your community thrive. Neighbors in conversation with a clinician in the Bronx.",

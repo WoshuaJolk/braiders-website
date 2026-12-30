@@ -4,29 +4,9 @@ import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import { Video } from "./components/video";
 import { email, introduction, phone } from "./content";
 import { homeMetadata } from "./social";
+import { exchangeContact, exchangeFlyer, exchangeSignup } from "./community-exchange";
 
 export const metadata = homeMetadata;
-
-const benefits = [
-  {
-    title: "Personalized information",
-    text: "Equip yourself with resources tailored to your community’s needs.",
-    photo: "personalized",
-    alt: "Two young people talking on outdoor steps",
-  },
-  {
-    title: "Spread the word with ease",
-    text: "Educate your community with easy-to-understand articles and videos.",
-    photo: "dialogue",
-    alt: "Three community members talking around a laptop",
-  },
-  {
-    title: "One-on-one guidance",
-    text: "Ask questions or share concerns with local health professionals.",
-    photo: "guidance",
-    alt: "A doctor listening to a patient",
-  },
-];
 
 const questions = [
   {
@@ -62,12 +42,25 @@ const questions = [
     ),
   },
   {
-    title: "How do I join BRAID?",
+    title: "How do I join the BRAID Community Exchange Network?",
     answer: (
       <>
-        Contact the BRAID team at{" "}
+        We welcome community members who want to share their ideas, learn together
+        and help improve health in the Bronx.{" "}
+        <Link href="/#community-exchange">Learn about the network and how to join</Link>.
+        You can also contact the BRAID team at{" "}
         <a href={`mailto:${email}`}>{email}</a> or call{" "}
-        <a href={phone.url}>{phone.label}</a> to discuss how you can get involved.
+        <a href={phone.url}>{phone.label}</a>.
+      </>
+    ),
+  },
+  {
+    title: "Can I attend a BRAID Community Exchange Event?",
+    answer: (
+      <>
+        Yes! Our Community Exchange Events are open to the public. Come share what
+        matters to you, ask questions and learn with others.{" "}
+        <Link href="/events">See upcoming events</Link>.
       </>
     ),
   },
@@ -88,7 +81,7 @@ export default function Home() {
               </svg>
             </em>
           </h1>
-          <p className="intro"><strong>Welcome to BRAID: Bridging Research, Accurate Information &amp; Dialogue</strong></p>
+          <p className="intro"><strong>Welcome to BRAID</strong></p>
           <div className="hero-text">
             <p>
               {introduction} Here, we believe in the power of knowledge to transform
@@ -126,7 +119,7 @@ export default function Home() {
           <div>
             <h2>What is BRAID?</h2>
             <Link className="text-link study-link" href="/scholarship">
-              Read our research <ArrowRight size={19} />
+              Explore our publications <ArrowRight size={19} />
             </Link>
           </div>
           <div className="about-copy">
@@ -158,18 +151,54 @@ export default function Home() {
         <Video id="community" videoId="dVF53kSily8" title="Hear what the community has to say about BRAID" />
       </section>
 
-      <section className="container partnership">
-        <h2>A partnership between medical professionals and <em>you.</em></h2>
-        <div className="benefits">
-          {benefits.map(({ title, text, photo, alt }) => (
-            <div key={photo}>
-              <div className="photo">
-                <Image src={`/images/${photo}.jpg`} alt={alt} fill sizes="(max-width: 800px) 90vw, 30vw" />
-              </div>
-              <h3>{title}</h3>
-              <p>{text}</p>
+      <section className="container community-exchange" id="community-exchange" aria-labelledby="exchange-title">
+        <div className="exchange-intro">
+          <div className="exchange-definition">
+            <h2 id="exchange-title">Building a Learning Health Care Community in the Bronx.</h2>
+            <p>
+              A Learning Health Care Community is a partnership where community members,
+              local organizations and health care teams listen to and learn from one another.
+              Together, we use what we learn to improve community health.
+            </p>
+            <p>
+              We want to build trust through honest, ongoing two-way dialogue. Your lived
+              experience, ideas and priorities help us co-design strategies for a healthier
+              Bronx. <strong>We want to learn from you, grow with you and work together.</strong>
+            </p>
+          </div>
+          <div className="photo exchange-photo">
+            <Image src="/images/dialogue.jpg" alt="Community members listening to one another and sharing ideas" fill sizes="(max-width: 800px) 88vw, 42vw" />
+          </div>
+        </div>
+
+        <div className="exchange-options">
+          <article className="exchange-card exchange-network">
+            <h3>Join our BRAID Community Exchange Network</h3>
+            <p>
+              Become part of our Learning Health Care Community! Join to share your voice,
+              receive invitations to community events, and hear about ways to get involved
+              and opportunities to learn.
+            </p>
+            <div className="exchange-card-actions">
+              <a className="button" href={exchangeSignup}>Join the network <ArrowRight size={20} /></a>
+              <a className="text-link" href={exchangeFlyer}>View the network flyer <ArrowUpRight size={19} /></a>
             </div>
-          ))}
+            <p className="exchange-form-note">
+              Our sign-up form currently uses the network’s former name. Prefer to connect directly?{" "}
+              <a href={exchangeContact}>Email us</a>.
+            </p>
+          </article>
+          <article className="exchange-card">
+            <h3>BRAID Community Exchange Events</h3>
+            <p>
+              Everyone is welcome! Come meet your neighbors and health care teams, exchange
+              ideas, ask questions and share what matters to you. Together, we can shape
+              solutions that reflect our community’s needs.
+            </p>
+            <div className="exchange-card-actions">
+              <Link className="button" href="/events">See upcoming events <ArrowRight size={20} /></Link>
+            </div>
+          </article>
         </div>
       </section>
 

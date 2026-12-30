@@ -27,6 +27,7 @@ export function Footer() {
             <Link href="/braiders">Our BRAIDers</Link>
             <Link href="/resources">Health Resources</Link>
             <Link href="/scholarship">Scholarship</Link>
+            <Link href="/events">Community Exchange Events</Link>
             <Link href="/#faq">Common Questions</Link>
             <Link href="/contact">Contact Us</Link>
           </nav>
