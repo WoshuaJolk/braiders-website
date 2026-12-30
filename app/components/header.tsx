@@ -11,6 +11,7 @@ const links = [
   ["About BRAID", "/model"],
   ["Our Team", "/team"],
   ["Our BRAIDers", "/braiders"],
+  ["Our Experts", "/experts"],
   ["Health Resources", "/resources"],
 ];
 
