@@ -56,7 +56,7 @@ export const publications: Publication[] = [
     manuscriptUrl: "https://preprint.press.jhu.edu/pchp/preprints/bridging-research-accurate-information-and-dialogue-braid-novel-strategy-build-community",
   },
   {
-    title: "What Matters to Us: Bridging Research and Accurate Information through Dialogue (BRAID) to Build Community Trust and Cultivate Vaccine Confidence",
+    title: "What matters to us: Bridging research and accurate information through dialogue (BRAID) to build community trust",
     authors: "Stephenson-Hunter C, Yusuf Y, Larson R, Campanella J and Gutnick DN",
     journal: "Preventive Medicine Reports 2023",
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199752/",
