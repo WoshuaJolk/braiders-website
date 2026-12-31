@@ -28,12 +28,20 @@ export function Scholarship({ publications, children }: { publications: Publicat
         image={{ src: "/images/scholarship.jpg", width: 1400, height: 1295, alt: "Six members of the BRAID team at the IHI Forum in 2022" }}
       >
         <p>
-          At BRAID, we take pride in our strong community partnerships and our
-          commitment to evidence-based research. Our publications and poster
-          presentations reflect our dedication to addressing community needs through
-          rigorous data analysis and innovative solutions. Explore our latest work to
-          see how we are making a difference together.
+          Our scholarship is grounded in community partnerships, dialogue, and shared
+          learning. Much of our published work uses qualitative approaches to better
+          understand community members’ experiences, perspectives, and priorities.
         </p>
+        <p>
+          <strong>Our BRAIDers are valued partners in this work and have contributed
+          as co-authors of our publications</strong>, ensuring that community
+          perspectives help shape our scholarship.
+        </p>
+        <p>
+          We also share what we are learning about the BRAID model and its potential
+          to build trust, strengthen community partnerships, and improve health together.
+        </p>
+        <p>Explore our publications, presentations, and plain-language summaries below.</p>
       </PageIntro>
       <section className="publications">
         <h2>Publications</h2>
