@@ -164,12 +164,16 @@ const communityExpertAffiliations: Affiliation[] = [
   { place: "", role: "BRAID Community Expert" },
 ];
 
+const caregiverExpertAffiliations: Affiliation[] = [
+  { place: "", role: "BRAID Community Expert · Alzheimer’s Caregiver" },
+];
+
 export const directoryOnlyBraiders: DirectoryBraider[] = [
   {
     name: "Bart Bailey",
     credentials: "MBA",
     photo: "bart-bailey-headshot.webp",
-    affiliations: communityExpertAffiliations,
+    affiliations: caregiverExpertAffiliations,
     bio: [
       "Bart Bailey is the COO of Courage to Care Consultancy, a certified leadership coach and author of It’s in Our Bones. More than 25 years in business operations inform his work on inclusive workplaces, emotional intelligence and authentic leadership.",
       "His family’s experience caring for his mother with Alzheimer’s disease has deepened his dedication to equity, empathy and open conversations about aging and caregiving.",
@@ -179,21 +183,11 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
     name: "Cándida A. Bidó",
     credentials: "MPH",
     photo: "candida-bido-centered.webp",
-    affiliations: communityExpertAffiliations,
+    affiliations: caregiverExpertAffiliations,
     bio: [
       "Cándida A. Bidó, MPH, is a dedicated community advocate and resident of the Town of Crawford in Orange County, New York. Through volunteerism, advocacy, and community engagement, she works to amplify the voices of Spanish-speaking residents in Orange County and Latino communities across the United States. Her work reflects a longstanding commitment to equity, inclusion, community empowerment, and reducing structural barriers that affect communities.",
       "Before retiring, Cándida A. Bidó served for 23 years as an Administrative Community Relations Specialist with the New York City Department of Health and Mental Hygiene. During her career, she supported emergency response efforts through the Office of Emergency Preparedness and Response and Incident Command Center. She continues to advocate for communities to be represented, respected, and valued as meaningful stakeholders and partners.",
       "For the past two years, Mrs. Bidó has received training through the Montefiore Office of Community and Population Health in the Bridging Research, Accurate Information & Dialogue (BRAID) Alzheimer’s Conversation Circle. Through this work, she supports community conversations focused on Alzheimer’s disease and dementia and contributes to building healthier and better-informed communities. Cándida’s commitment to Alzheimer’s education and community engagement is also deeply personal. Drawing on her lived experience caring for her mother, who lived with Alzheimer’s disease, Cándida brings compassion, understanding, and a firsthand perspective to conversations that support individuals, families, and caregivers affected by Alzheimer’s disease and dementia.",
-    ],
-  },
-  {
-    name: "Beverly McNeely",
-    photo: "beverly-mcneely-portrait.jpg",
-    affiliations: communityExpertAffiliations,
-    bio: [
-      "I retired in 2015 after a rewarding 26-year career as a mathematics teacher with the New York City Department of Education. As the youngest of five sisters, family has always been at the center of my life and values.",
-      "In 2005, my mother was diagnosed with dementia shortly before her 90th birthday. When she could no longer live independently, my fourth sister and I became her primary caregivers. While both of us maintained full-time careers outside of healthcare, we worked together to ensure our mother received around-the-clock care. We hired a home health aide during the day and personally shared caregiving responsibilities during the remaining hours, providing support, companionship, and care throughout her journey.",
-      "My caregiving experience profoundly shaped my understanding of the challenges and rewards that families face when supporting a loved one with dementia. After caring for my mother during the final three years of her life while balancing my roles as an educator, mother of two, and grandmother of two, I joined BRAID to share my story, connect with others, and help support caregivers navigating similar experiences.",
     ],
   },
   {
@@ -205,6 +199,16 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
       "Gladys Baez, LPN, is a licensed practical nurse with a degree in Community Health Education and more than 45 years of experience serving older adults in hospital, long-term care, and community settings. Throughout her distinguished career, she specialized in geriatric care, dedicating herself to improving the health, well-being, and quality of life of seniors.",
       "Although now retired, Gladys remains deeply committed to her passion for advocacy, education, and raising awareness on behalf of older adults. Through her involvement with J.A.S.A. Senior Center, she has continued to give back to her community by participating in health education classes, presentations, and projects designed to support and empower seniors.",
       "Driven by a belief in the importance of education, self-care, and community engagement, Gladys works to encourage older adults to take an active role in their health and wellness. She is honored to collaborate with community partners and fellow advocates to enhance the lives of seniors and strengthen resources that support healthy aging.",
+    ],
+  },
+  {
+    name: "Beverly McNeely",
+    photo: "beverly-mcneely-portrait.jpg",
+    affiliations: caregiverExpertAffiliations,
+    bio: [
+      "I retired in 2015 after a rewarding 26-year career as a mathematics teacher with the New York City Department of Education. As the youngest of five sisters, family has always been at the center of my life and values.",
+      "In 2005, my mother was diagnosed with dementia shortly before her 90th birthday. When she could no longer live independently, my fourth sister and I became her primary caregivers. While both of us maintained full-time careers outside of healthcare, we worked together to ensure our mother received around-the-clock care. We hired a home health aide during the day and personally shared caregiving responsibilities during the remaining hours, providing support, companionship, and care throughout her journey.",
+      "My caregiving experience profoundly shaped my understanding of the challenges and rewards that families face when supporting a loved one with dementia. After caring for my mother during the final three years of her life while balancing my roles as an educator, mother of two, and grandmother of two, I joined BRAID to share my story, connect with others, and help support caregivers navigating similar experiences.",
     ],
   },
   {

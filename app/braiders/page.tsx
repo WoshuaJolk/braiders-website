@@ -11,6 +11,12 @@ export const metadata = pageMetadata({
 });
 
 export default function BraidersPage() {
+  // Introduce the newer community experts immediately after Bishop Senior and Rev. Peart.
+  const directory = [
+    ...listedBraiders.slice(0, 2),
+    ...directoryOnlyBraiders,
+    ...listedBraiders.slice(2),
+  ];
   return (
     <div className="container interior people-page">
       <h1>Meet our BRAIDers.</h1>
@@ -25,23 +31,14 @@ export default function BraidersPage() {
       </div>
       <h2 className="visually-hidden">Our BRAIDers</h2>
       <div className="people">
-        {listedBraiders.map((person) => (
+        {directory.map((person) => (
           <Meet
-            key={person.id}
+            key={"id" in person ? person.id : person.name}
             name={fullName(person)}
             photo={`/images/leaders/${person.photo}`}
             affiliations={person.affiliations}
             bio={person.bio}
-            resources={`/${person.id}`}
-          />
-        ))}
-        {directoryOnlyBraiders.map((person) => (
-          <Meet
-            key={person.name}
-            name={fullName(person)}
-            photo={`/images/leaders/${person.photo}`}
-            affiliations={person.affiliations}
-            bio={person.bio}
+            resources={"id" in person ? `/${person.id}` : undefined}
           />
         ))}
       </div>
