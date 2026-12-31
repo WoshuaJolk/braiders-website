@@ -78,19 +78,9 @@ const pastProjects: BraidProject[] = [
     graphic: { src: "/images/projects/clinical-trials.webp", width: 160, height: 160 },
   },
   {
-    title: "Vaccines",
-    description: "Exploring community questions about COVID-19 vaccines and sharing accurate information.",
-    graphic: { src: "/images/projects/vaccines.webp", width: 170, height: 170 },
-  },
-  {
     title: "Mental health",
     description: "Understanding experiences of stigma, trust and participation in mental health studies.",
     graphic: { src: "/images/projects/mental-health.webp", width: 172, height: 172 },
-  },
-  {
-    title: "HPV vaccination (British Columbia)",
-    description: "Exploring community perspectives on HPV vaccination.",
-    graphic: { src: "/images/projects/hpv-vaccination.webp", width: 170, height: 170 },
   },
   {
     title: "Inclusion of people with developmental disabilities",
@@ -106,6 +96,16 @@ const pastProjects: BraidProject[] = [
     title: "Study of Latinos (HCHS/SOL) – Brain health",
     description: "Sharing findings with the community about the relationship between socioeconomic stressors in childhood and dementia risk later in life.",
     graphic: { src: "/images/projects/study-of-latinos.webp", width: 250, height: 202 },
+  },
+  {
+    title: "HPV vaccination (British Columbia)",
+    description: "Exploring community perspectives on HPV vaccination.",
+    graphic: { src: "/images/projects/hpv-vaccination.webp", width: 170, height: 170 },
+  },
+  {
+    title: "Vaccines",
+    description: "Exploring community questions about COVID-19 vaccines and sharing accurate information.",
+    graphic: { src: "/images/projects/vaccines.webp", width: 170, height: 170 },
   },
 ];
 
