@@ -3,33 +3,38 @@ export type Publication = { title: string; authors: string; journal: string; url
 export const publications: Publication[] = [
   {
     title: "Towards a learning healthcare community in the Bronx: evaluating the Bridging Research, Accurate Information and Dialogue (BRAID) model",
-    authors: "McNeilly SM, Wang KW, Jacobs SJ, Yone NS, Williams DE, Rapkin BD, Gutnick DN.",
+    authors: "McNeilly SM, Wang KW, Jacobs SA, Yone NS, Williams DA, Rapkin BD, Joseph CD, Gutnick DN.",
     journal: "Health Res Policy Syst. 2025",
-    url: "https://pubmed.ncbi.nlm.nih.gov/39972399/",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11837684/",
   },
   {
     title: "Motivational Interviewing is “Doing” What Matters: Integrating Motivational Interviewing Spirit and Skills into What Matters to You? Conversations",
     authors: "Gutnick D and McNeilly S.",
     journal: "J Patient Exp. 2025",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11822820/",
   },
   {
-    title: "Research protocol for bridging research, accurate information and dialogue (BRAID)—clinical trials: a mixed-methods study of a community-based intervention to improve trust and participation in clinical trials",
+    title: "Research protocol for bridging research, accurate information and dialogue (BRAID)—clinical trials: a mixed-methods study of a community-based intervention to improve trust and diversify participation in clinical trials",
     authors: "Gutnick DN, Lozano P, Rodriguez Martinez S, Wang KW, Williams DA, Rapkin BD and Gonzalez-Lepage N",
     journal: "Frontiers Public Health 2024",
+    url: "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2024.1407726/full",
   },
   {
     title: "Empowering Trusted Messengers With Motivational Interviewing Skills: Improving Dissemination of Accurate Information to Communities",
     authors: "Ivantechenko M, Akhter S, Gutnick D.",
-    journal: "Community Health Equity Res Policy 2024",
+    journal: "Community Health Equity Res Policy 2025 (published online 2024)",
+    url: "https://journals.sagepub.com/doi/full/10.1177/2752535X241304081",
   },
   {
     title: "Bridging Research, Accurate Information and Dialogue (BRAID): A novel strategy to build community trust",
     authors: "Gutnick DN, Stephenson-Hunter C, Spurrell-Huss E, Byrne-Zaaloff M, Shuman S and Rapkin BD",
-    journal: "Progress in Community Health Partnerships (Pre-publication) 2023",
+    journal: "Progress in Community Health Partnerships 2024",
+    url: "https://preprint.press.jhu.edu/pchp/preprints/bridging-research-accurate-information-and-dialogue-braid-novel-strategy-build-community",
   },
   {
-    title: "What Matters to Us: Bridging Research and Accurate Information through Dialogue (BRAID) to Build Community Trust",
+    title: "What Matters to Us: Bridging Research and Accurate Information through Dialogue (BRAID) to Build Community Trust and Cultivate Vaccine Confidence",
     authors: "Stephenson-Hunter C, Yusuf Y, Larson R, Campanella J and Gutnick DN",
     journal: "Preventive Medicine Reports 2023",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10199752/",
   },
 ];
