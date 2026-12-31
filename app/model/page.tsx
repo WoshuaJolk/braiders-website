@@ -100,12 +100,12 @@ const pastProjects: BraidProject[] = [
   {
     title: "Genomics – The Garifuna Heart Initiative (Cardio-BRAID)",
     description: "Partnering with Garifuna community members to discuss inherited heart health risks and share accurate information.",
-    graphic: { src: "/images/projects/garifuna-heart-initiative.webp", width: 170, height: 170 },
+    graphic: { src: "/images/projects/garifuna-heart-initiative.webp", width: 222, height: 228 },
   },
   {
     title: "Study of Latinos (HCHS/SOL) – Brain health",
     description: "Sharing findings with the community about the relationship between socioeconomic stressors in childhood and dementia risk later in life.",
-    graphic: { src: "/images/projects/study-of-latinos.webp", width: 190, height: 178 },
+    graphic: { src: "/images/projects/study-of-latinos.webp", width: 250, height: 202 },
   },
 ];
 
