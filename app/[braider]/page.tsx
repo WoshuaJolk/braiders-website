@@ -1,10 +1,9 @@
-import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
 import { braiders, fullName } from "../content";
 import { Bio } from "../components/bio";
-import { Affiliations } from "../components/meet";
+import { Affiliations, BraiderPortrait } from "../components/meet";
 import { ResourceList } from "../components/resource-list";
 import { pageMetadata } from "../social";
 
@@ -50,7 +49,7 @@ export default async function ProfilePage(props: Props) {
       <div className="profile-columns">
         <div className="profile-intro">
           {person.photo && (
-            <Image src={`/images/leaders/${person.photo}`} alt="" loading="eager" height={148} width={148} />
+            <BraiderPortrait photo={`/images/leaders/${person.photo}`} size={148} eager />
           )}
           <div>
             <h1>{fullName(person)}</h1>

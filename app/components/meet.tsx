@@ -1,4 +1,5 @@
 import Image from "next/image";
+import type { CSSProperties } from "react";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import type { Affiliation } from "../content";
@@ -10,7 +11,25 @@ type Props = {
   affiliations: Affiliation[];
   bio: string[];
   resources?: string;
+  braiderPortrait?: boolean;
 };
+
+// Individual focal points keep each face centered within the circular crop.
+const portraitStyles: Record<string, CSSProperties> = {
+  "ingrid-peart.png": { objectPosition: "50% 12%" },
+  "sybil-francis.jpg": { objectPosition: "50% 30%" },
+  "carlos-tejeda.png": { transform: "scale(1.42)", transformOrigin: "left 15%" },
+  "tomara-forest.jpg": { transform: "scale(1.12)", transformOrigin: "right 45%" },
+};
+
+export function BraiderPortrait({ photo, size = 168, eager = false }: { photo: string; size?: number; eager?: boolean }) {
+  const filename = photo.split("/").pop() ?? "";
+  return (
+    <span className="braider-portrait">
+      <Image src={photo} alt="" width={size} height={size} loading={eager ? "eager" : "lazy"} style={portraitStyles[filename]} />
+    </span>
+  );
+}
 
 export function Affiliations({ items }: { items: Affiliation[] }) {
   if (!items.length) return null;
@@ -21,10 +40,10 @@ export function Affiliations({ items }: { items: Affiliation[] }) {
   );
 }
 
-export function Meet({ name, photo, affiliations, bio, resources }: Props) {
+export function Meet({ name, photo, affiliations, bio, resources, braiderPortrait }: Props) {
   return (
     <article className="meet">
-      <Image src={photo} alt="" width={168} height={168} />
+      {braiderPortrait ? <BraiderPortrait photo={photo} /> : <Image src={photo} alt="" width={168} height={168} />}
       <div>
         <h3>{name}</h3>
         <Affiliations items={affiliations} />

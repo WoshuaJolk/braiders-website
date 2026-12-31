@@ -36,6 +36,7 @@ export default function BraidersPage() {
             key={"id" in person ? person.id : person.name}
             name={fullName(person)}
             photo={`/images/leaders/${person.photo}`}
+            braiderPortrait
             affiliations={person.affiliations}
             bio={person.bio}
             resources={"id" in person ? `/${person.id}` : undefined}
