@@ -23,7 +23,7 @@ export const leaders: Member[] = [
     bio: debraWilliamsBio,
   },
   {
-    name: "Krystine Ferreira",
+    name: "Krystine Ferreira, MS",
     photo: "krystine-ferreira.jpg",
     affiliations: [
       { place: "", role: "Community Health Liaison" },
