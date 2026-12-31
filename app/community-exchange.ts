@@ -15,7 +15,7 @@ export const exchangeEvents: ExchangeEvent[] = [
   {
     name: "Let’s Talk About Alzheimer’s Disease",
     date: "Planned for February 2027 — date and time to be announced",
-    location: "United Church of Jesus Christ (Bishop Senior’s church), Bronx, NY",
+    location: "United Church of Jesus Christ, 3936 Bronxwood Avenue, Bronx, NY 10466",
     description: "Join us for short talks and small-group conversations about Alzheimer’s disease. Bring your questions, share your experiences, and learn together.",
   },
 ];
