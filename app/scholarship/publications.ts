@@ -1,11 +1,22 @@
-export type Publication = { title: string; authors: string; journal: string; url?: string };
+export type Publication = {
+  title: string;
+  authors: string;
+  journal: string;
+  url?: string;
+  communityAuthors?: string[];
+  policyBriefUrl?: string;
+  manuscriptUrl?: string;
+};
 
 export const publications: Publication[] = [
   {
     title: "Bridging Research, Accurate Information, and Dialogue (BRAID) to Improve Trust in Clinical Research Trials",
     authors: "Yone NS*, Jacobs SA*, McNeilly SM, Williams D, Senior GA, Peart I, Gutnick DN.",
-    journal: "Progress in Community Health Partnerships. November 2026 (accepted manuscript available)",
-    url: "https://preprint.press.jhu.edu/pchp/index.php/preprints/bridging-research-accurate-information-and-dialogue-braid-improve-trust-clinical-research",
+    journal: "Progress in Community Health Partnerships. November 2026",
+    url: "https://muse.jhu.edu/pub/1/article/1011137",
+    communityAuthors: ["Senior GA", "Peart I"],
+    policyBriefUrl: "https://muse.jhu.edu/pub/1/article/1011131/pdf",
+    manuscriptUrl: "https://preprint.press.jhu.edu/pchp/index.php/preprints/bridging-research-accurate-information-and-dialogue-braid-improve-trust-clinical-research",
   },
   {
     title: "“They Don’t Know Me, Except That I’m Crazy”: Psychiatric Patients’ Perceptions of Research Participation and Stigma",
@@ -41,7 +52,8 @@ export const publications: Publication[] = [
     title: "Bridging Research, Accurate Information and Dialogue (BRAID): A novel strategy to build community trust",
     authors: "Gutnick DN, Stephenson-Hunter C, Spurrell-Huss E, Byrne-Zaaloff M, Shuman S and Rapkin BD",
     journal: "Progress in Community Health Partnerships 2024",
-    url: "https://preprint.press.jhu.edu/pchp/preprints/bridging-research-accurate-information-and-dialogue-braid-novel-strategy-build-community",
+    url: "https://muse.jhu.edu/pub/1/article/930720",
+    manuscriptUrl: "https://preprint.press.jhu.edu/pchp/preprints/bridging-research-accurate-information-and-dialogue-braid-novel-strategy-build-community",
   },
   {
     title: "What Matters to Us: Bridging Research and Accurate Information through Dialogue (BRAID) to Build Community Trust and Cultivate Vaccine Confidence",
