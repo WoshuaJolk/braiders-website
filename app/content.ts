@@ -194,7 +194,7 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
     name: "Gladys Baez",
     credentials: "LPN",
     photo: "gladys-baez-portrait.jpg",
-    affiliations: communityExpertAffiliations,
+    affiliations: caregiverExpertAffiliations,
     bio: [
       "Gladys Baez, LPN, is a licensed practical nurse with a degree in Community Health Education and more than 45 years of experience serving older adults in hospital, long-term care, and community settings. Throughout her distinguished career, she specialized in geriatric care, dedicating herself to improving the health, well-being, and quality of life of seniors.",
       "Although now retired, Gladys remains deeply committed to her passion for advocacy, education, and raising awareness on behalf of older adults. Through her involvement with J.A.S.A. Senior Center, she has continued to give back to her community by participating in health education classes, presentations, and projects designed to support and empower seniors.",
