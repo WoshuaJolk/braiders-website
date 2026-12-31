@@ -20,7 +20,7 @@ const steps = [
       "The community experts are invited to participate in ongoing “Conversation Circles” with clinicians and scientists, around health issues that are important to them and their communities.",
     ],
     image: {
-      src: "/images/model/partners.png", width: 1179, height: 791,
+      src: "/images/model/partners-braid-palette.png", width: 1179, height: 791,
       alt: "A braid whose strands are a food pantry, housing agency, library, shelter, CBOs, schools and churches",
     },
   },
@@ -31,7 +31,7 @@ const steps = [
       "Once a sense of trust is established, participants are supported as they work to co-create accurate health messages tailored for the local community.",
     ],
     image: {
-      src: "/images/model/phase-one.png", width: 1280, height: 969,
+      src: "/images/model/phase-one-braid-palette.png", width: 1280, height: 969,
       alt: "Phase 1, trust building and codesign. Conversation Circles elicit community concerns and codesign messages. Clinicians and scientists understand what matters and provide accurate information. Community feedback links the two, leading to trust and co-designed accurate messages.",
     },
   },
@@ -42,7 +42,7 @@ const steps = [
       "BRAIDers bring lessons learned about emerging community concerns and beliefs back to the Conversation Circles to inform the development of new health messages that address what matters to their community.",
     ],
     image: {
-      src: "/images/model/phase-two.png", width: 1092, height: 990,
+      src: "/images/model/phase-two-braid-palette.png", width: 1092, height: 990,
       alt: "Phase 2, message dissemination. BRAIDing activates a circuit of sharing co-created messages, identifying new concerns and increasing trust, with feedback to the Conversation Circles.",
     },
   },
@@ -158,7 +158,7 @@ export default function ModelPage() {
       <section className="model-overview">
         <h2>The diagram below puts the pieces of the dynamic BRAID model together</h2>
         <Image
-          src="/images/model/overview.png"
+          src="/images/model/overview-braid-palette.png"
           width={1968}
           height={1181}
           alt="The two phases together. Trust and co-designed messages from the Conversation Circles in phase 1 lead to BRAIDing in phase 2, whose feedback returns to the Conversation Circles."
