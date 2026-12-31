@@ -214,7 +214,7 @@ export const directoryOnlyBraiders: DirectoryBraider[] = [
   {
     name: "Liz Marcia Auguiste",
     credentials: "MBA",
-    photo: "liz-marcia-auguiste-studio.jpg",
+    photo: "liz-marcia-auguiste-bokeh.jpg",
     affiliations: communityExpertAffiliations,
     bio: [
       "Liz Marcia Auguiste is a purpose coach, educator, speaker, and business strategist whose mission is to help individuals discover and fulfill their God-given purpose. Guided by the mantra, “Live life on purpose for a purpose,” she brings more than ten years of teaching experience and serves as a certified Hospitality Department Trainer with the American Hotel & Lodging Educational Institute (AHLEI). Liz holds a Postgraduate Diploma in Hospitality Management, a Bachelor’s Degree in Technical Management with a concentration in Hospitality, an MBA, and is currently pursuing a doctorate in Strategic Leadership.",

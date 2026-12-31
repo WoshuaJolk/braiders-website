@@ -19,7 +19,7 @@ const portraitStyles: Record<string, CSSProperties> = {
   "ingrid-peart.png": { objectPosition: "50% 12%" },
   "sybil-francis.jpg": { objectPosition: "50% 52%" },
   "carlos-tejeda.png": { transform: "scale(1.42)", transformOrigin: "20% 15%" },
-  "liz-marcia-auguiste-studio.jpg": { transform: "scale(1.12)", transformOrigin: "left top" },
+  "liz-marcia-auguiste-bokeh.jpg": { transform: "scale(1.12)", transformOrigin: "left top" },
   "tomara-forest.jpg": { transform: "scale(1.12)", transformOrigin: "right 45%" },
 };
 
