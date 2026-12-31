@@ -2,6 +2,12 @@ export type Publication = { title: string; authors: string; journal: string; url
 
 export const publications: Publication[] = [
   {
+    title: "Bridging Research, Accurate Information, and Dialogue (BRAID) to Improve Trust in Clinical Research Trials",
+    authors: "Yone NS*, Jacobs SA*, McNeilly SM, Williams D, Senior GA, Peart I, Gutnick DN.",
+    journal: "Progress in Community Health Partnerships. November 2026 (accepted manuscript available)",
+    url: "https://preprint.press.jhu.edu/pchp/index.php/preprints/bridging-research-accurate-information-and-dialogue-braid-improve-trust-clinical-research",
+  },
+  {
     title: "Towards a learning healthcare community in the Bronx: evaluating the Bridging Research, Accurate Information and Dialogue (BRAID) model",
     authors: "McNeilly SM, Wang KW, Jacobs SA, Yone NS, Williams DA, Rapkin BD, Joseph CD, Gutnick DN.",
     journal: "Health Res Policy Syst. 2025",
