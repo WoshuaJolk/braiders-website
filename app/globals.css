@@ -1047,6 +1047,62 @@ address svg {
   font: italic 400 clamp(1.4rem, 2.1vw, 1.8rem)/1.3 var(--font-serif), Georgia, serif;
 }
 
+/* Community Exchange Series introduction and event formats */
+.exchange-events-page .page-intro {
+  gap: clamp(28px, 4vw, 62px);
+}
+
+.exchange-events-page .page-intro h1 {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+}
+
+.exchange-events-page .page-intro img {
+  border-radius: 16px;
+}
+
+.exchange-expect {
+  margin-top: clamp(42px, 6vw, 84px);
+}
+
+.exchange-expect h2 {
+  font-size: clamp(2rem, 3.2vw, 3.1rem);
+}
+
+.exchange-expect ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 34px);
+  list-style: none;
+  margin: 24px 0 0;
+  padding: 0;
+}
+
+.exchange-expect li {
+  padding: clamp(20px, 2.5vw, 32px);
+  border: 1px solid var(--rule);
+  border-radius: 18px;
+  background: var(--tint);
+}
+
+.exchange-expect h3 {
+  font-size: clamp(1.45rem, 2.2vw, 1.9rem);
+  margin-bottom: 10px;
+}
+
+.exchange-events-list .exchange-options:has(> :only-child) {
+  grid-template-columns: minmax(0, 56rem);
+}
+
+.exchange-event-invitation {
+  margin-top: 24px;
+}
+
+@media (max-width: 800px) {
+  .exchange-expect ul {
+    grid-template-columns: 1fr;
+  }
+}
+
 .exchange-events-list {
   margin-top: clamp(42px, 6vw, 84px);
 }
