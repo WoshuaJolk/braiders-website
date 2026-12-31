@@ -136,7 +136,7 @@ export default function ModelPage() {
       <PageIntro
         title="The BRAID model"
         lead="BRAID stands for Bridging Research, Accurate Information, and Dialogue"
-        image={{ src: "/images/model/conversation-circle.png", width: 861, height: 738, alt: "People sitting in a circle, talking" }}
+        image={{ src: "/images/model/conversation-circle-illustrated.webp", width: 1354, height: 1161, alt: "Illustration of Bronx community members and a clinician listening to a community elder in a conversation circle" }}
       >
         <p>
           BRAID is an evidence-based, two-phase model developed at the Albert Einstein
