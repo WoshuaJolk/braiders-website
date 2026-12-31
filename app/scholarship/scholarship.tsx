@@ -3,6 +3,22 @@ import { ArrowUpRight } from "lucide-react";
 import { PageIntro } from "../components/page-intro";
 import type { Publication } from "./publications";
 
+function PublicationAuthors({ authors, communityAuthors }: Pick<Publication, "authors" | "communityAuthors">) {
+  if (!communityAuthors?.length) return <>{authors}</>;
+
+  return (
+    <>
+      {authors.split(/(,\s+|\s+and\s+)/).map((part, index) =>
+        communityAuthors.includes(part.replace(/[.*]+$/, "")) ? (
+          <strong className="community-author" key={index}>
+            {part.replace(/\.$/, "")}<sup aria-label="BRAIDer – Community Partner and Co-author">†</sup>{part.endsWith(".") ? "." : ""}
+          </strong>
+        ) : part
+      )}
+    </>
+  );
+}
+
 export function Scholarship({ publications, children }: { publications: Publication[]; children?: ReactNode }) {
   return (
     <div className="container interior">
@@ -21,12 +37,29 @@ export function Scholarship({ publications, children }: { publications: Publicat
       </PageIntro>
       <section className="publications">
         <h2>Publications</h2>
+        {publications.some(({ communityAuthors }) => communityAuthors?.length) && (
+          <p className="community-author-legend">
+            <strong>†</strong> BRAIDer – Community Partner and Co-author
+          </p>
+        )}
         <ul>
-          {publications.map(({ title, authors, journal, url }) => (
+          {publications.map(({ title, authors, journal, url, communityAuthors, policyBriefUrl, manuscriptUrl }) => (
             <li key={title}>
               <h3>{url ? <a href={url}>{title} <ArrowUpRight size={18} /></a> : title}</h3>
-              <p>{authors}</p>
+              <p><PublicationAuthors authors={authors} communityAuthors={communityAuthors} /></p>
               <p><cite>{journal}</cite></p>
+              {(policyBriefUrl || manuscriptUrl) && (
+                <div className="publication-reading-links">
+                  {policyBriefUrl && (
+                    <a className="policy-brief-link" href={policyBriefUrl}>
+                      Read the plain-language community policy brief (PDF) <ArrowUpRight size={16} aria-hidden="true" />
+                    </a>
+                  )}
+                  {manuscriptUrl && (
+                    <a href={manuscriptUrl}>Free accepted manuscript <ArrowUpRight size={16} aria-hidden="true" /></a>
+                  )}
+                </div>
+              )}
             </li>
           ))}
         </ul>
