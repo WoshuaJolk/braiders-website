@@ -24,7 +24,7 @@ export const leaders: Member[] = [
   },
   {
     name: "Krystine Ferreira, MS",
-    photo: "krystine-ferreira.jpg",
+    photo: "krystine-ferreira-portrait.webp",
     affiliations: [
       { place: "", role: "Community Health Liaison" },
     ],
