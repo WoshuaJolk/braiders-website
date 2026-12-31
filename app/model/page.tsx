@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Baby, UsersRound, type LucideIcon } from "lucide-react";
 import { PageIntro } from "../components/page-intro";
 import { pageMetadata } from "../social";
 
@@ -48,55 +48,87 @@ const steps = [
   },
 ];
 
-const currentProjects = [
+type ProjectGraphic =
+  | { src: string; width: number; height: number }
+  | { icon: LucideIcon; tone: "rose" | "teal" };
+
+type BraidProject = {
+  title: string;
+  description: string;
+  graphic: ProjectGraphic;
+};
+
+const currentProjects: BraidProject[] = [
   {
     title: "BRAID–Alzheimer’s Caregivers",
-    description: "Learning from caregivers about what matters most to them and working together on practical information and support.",
+    description: "Partnering with family and other caregivers of people living with Alzheimer’s disease to understand their experiences and co-design practical information, resources and support that meet their needs.",
+    graphic: { src: "/images/projects/alzheimers-ribbon.webp", width: 170, height: 170 },
   },
   {
     title: "BRAID–Maternal Health",
-    description: "Listening to community perspectives and co-designing strategies to support maternal health.",
+    description: "Partnering with the community to reduce maternal health disparities by co-designing strategies to improve the quality of care before, during and after pregnancy.",
+    graphic: { icon: Baby, tone: "rose" },
   },
 ];
 
-const pastProjects = [
+const pastProjects: BraidProject[] = [
   {
     title: "Clinical trials",
     description: "Listening to community concerns about clinical trials, building trust and promoting inclusion.",
+    graphic: { src: "/images/projects/clinical-trials.webp", width: 160, height: 160 },
   },
   {
     title: "Vaccines",
     description: "Exploring community questions about COVID-19 vaccines and sharing accurate information.",
+    graphic: { src: "/images/projects/vaccines.webp", width: 170, height: 170 },
   },
   {
     title: "Mental health",
     description: "Understanding experiences of stigma, trust and participation in mental health studies.",
+    graphic: { src: "/images/projects/mental-health.webp", width: 172, height: 172 },
   },
   {
     title: "HPV vaccination (British Columbia)",
     description: "Exploring community perspectives on HPV vaccination.",
-  },
-  {
-    title: "BRAID network analysis",
-    description: "Examining how BRAIDers share health information through their social networks.",
+    graphic: { src: "/images/projects/hpv-vaccination.webp", width: 170, height: 170 },
   },
   {
     title: "Inclusion of people with developmental disabilities",
     description: "Encouraging the inclusion of people with developmental disabilities in health studies.",
+    graphic: { icon: UsersRound, tone: "teal" },
   },
   {
     title: "Genomics – The Garifuna Heart Initiative (Cardio-BRAID)",
     description: "Partnering with Garifuna community members to discuss inherited heart health risks and share accurate information.",
+    graphic: { src: "/images/projects/garifuna-heart-initiative.webp", width: 170, height: 170 },
   },
   {
     title: "Study of Latinos (HCHS/SOL) – Brain health",
     description: "Sharing findings with the community about the relationship between socioeconomic stressors in childhood and dementia risk later in life.",
-  },
-  {
-    title: "Alzheimer’s disease",
-    description: "Exploring community questions and perspectives on Alzheimer’s disease, dementia and brain health.",
+    graphic: { src: "/images/projects/study-of-latinos.webp", width: 190, height: 178 },
   },
 ];
+
+function ProjectCard({ project }: { project: BraidProject }) {
+  const { title, description, graphic } = project;
+  const Icon = "icon" in graphic ? graphic.icon : null;
+
+  return (
+    <li className="braid-project-card">
+      {"src" in graphic ? (
+        <div className="braid-project-graphic braid-project-graphic-image" aria-hidden="true">
+          <Image {...graphic} alt="" sizes="104px" />
+        </div>
+      ) : (
+        <div className={`braid-project-graphic braid-project-graphic-${graphic.tone}`} aria-hidden="true">
+          {Icon && <Icon size={52} strokeWidth={1.65} />}
+        </div>
+      )}
+      <h4>{title}</h4>
+      <p>{description}</p>
+    </li>
+  );
+}
 
 export default function ModelPage() {
   return (
@@ -141,22 +173,16 @@ export default function ModelPage() {
         <section className="braid-project-group" aria-labelledby="current-projects-heading">
           <h3 id="current-projects-heading">Current projects</h3>
           <ul className="braid-project-grid braid-project-grid-current">
-            {currentProjects.map(({ title, description }) => (
-              <li className="braid-project-card" key={title}>
-                <h4>{title}</h4>
-                <p>{description}</p>
-              </li>
+            {currentProjects.map((project) => (
+              <ProjectCard key={project.title} project={project} />
             ))}
           </ul>
         </section>
         <section className="braid-project-group" aria-labelledby="past-projects-heading">
           <h3 id="past-projects-heading">Past projects</h3>
           <ul className="braid-project-grid">
-            {pastProjects.map(({ title, description }) => (
-              <li className="braid-project-card" key={title}>
-                <h4>{title}</h4>
-                <p>{description}</p>
-              </li>
+            {pastProjects.map((project) => (
+              <ProjectCard key={project.title} project={project} />
             ))}
           </ul>
         </section>

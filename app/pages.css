@@ -471,6 +471,42 @@ sup {
   background: var(--paper);
 }
 
+
+.braid-project-graphic {
+  display: grid;
+  place-items: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  background: #f4f7f8;
+  color: var(--blue);
+}
+
+.braid-project-graphic-image {
+  background: #fff;
+  border: 1px solid #e2e8ea;
+}
+
+.braid-project-graphic-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 15px;
+}
+
+.braid-project-graphic-rose {
+  background: #f9e7ed;
+  color: #9b3b62;
+}
+
+.braid-project-graphic-teal {
+  background: #e1f1ea;
+  color: #176c72;
+}
+
 .braid-project-card h4 {
   color: var(--ink);
   font-size: clamp(1.08rem, 1.45vw, 1.25rem);
