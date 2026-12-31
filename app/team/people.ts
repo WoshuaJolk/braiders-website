@@ -55,14 +55,35 @@ type Expert = Member & { expertise: string };
 
 export const experts: Expert[] = [
   {
-    name: "Paola Filigrana, PhD",
-    expertise: "Brain Health in Latinos",
-    photo: "paola-filigrana.jpg",
-    affiliations: [{ place: `${einstein}, Department of Epidemiology and Population Health`, role: "Research Assistant Professor" }],
+    name: "Jason Cohen, MD",
+    expertise: "Alzheimer’s Disease, Dementia and Healthy Aging",
+    photo: "jason-cohen.jpg",
+    affiliations: [{ place: einstein, role: "Assistant Professor of Neurology and Psychiatry" }],
     bio: [
-      "Dr. Filigrana studies modifiable risk factors, life-course epidemiology, brain health, and cardiovascular health.",
-      "Dr. Filigrana is an epidemiologist interested in understanding how modifiable risk factors across a person’s lifespan influence brain health and cardiovascular health.",
+      "Jason Cohen, MD, is an Assistant Professor of Neurology and Psychiatry at Albert Einstein College of Medicine and Montefiore Medical Center in the Bronx, NY. He is based at the Montefiore Center for the Aging Brain, where he is part of a multidisciplinary team working to diagnose and manage cognitive decline in older adults. He is the Site Director for Education, and teaches health professionals and the public about dementia-related topics. He is passionate about working with the community and sharing accurate information to empower patients and caregivers. He is on the Medical Advisory Board for the Lewy Body Dementia Resource Center and collaborates with the Alzheimer's Association. Dr. Cohen's research interests include cognitive decline in Frontotemporal Dementia.",
     ],
+  },
+  {
+    name: "Jessica Zwerling, MD, MS",
+    expertise: "Alzheimer’s Disease & Healthy Aging",
+    photo: "jessica-zwerling.jpg",
+    affiliations: [
+      { place: "Montefiore Einstein", role: "Director of the Center of Excellence for Alzheimer’s Disease" },
+      { place: einstein, role: "Professor of Neurology and Psychiatry" },
+    ],
+    bio: [
+      "Dr. Zwerling is a Professor in the Saul R. Korey Department of Neurology and a Professor in Psychiatry at the Albert Einstein College of Medicine. She is the Director of the Center of Excellence for Alzheimer’s Disease at Montefiore-Einstein. Dr. Zwerling’s clinical focus is on identifying risk factors for cognitive decline and dementia, as well as factors that promote successful aging. She conducts research on optimizing healthcare delivery systems and promoting health equity, the results of which have been published in numerous peer-reviewed journals. Her pioneered community based organization integrated model of care has been replicated across other health care systems. She is an international expert and serves as an advisor on many panels focused on neurodegenerative disease recognition and management, as well as clinical trials.",
+    ],
+  },
+  {
+    name: "Paola Ogando",
+    expertise: "Alzheimer's Caregiver Supports and Social Work",
+    photo: "paola-ogando.jpg",
+    affiliations: [
+      { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Program Director of Social Work and Patient Care Coordinator" },
+      { place: "JASA", role: "Program Director, Health Services" },
+    ],
+    bio: [],
   },
   {
     name: "Sri Raj, PhD, MA",
@@ -81,6 +102,16 @@ export const experts: Expert[] = [
     affiliations: [{ place: einstein, role: "Professor of Epidemiology & Population Health and Pediatrics" }],
     bio: [
       "Carmen Isasi, MD, PhD is Professor of Epidemiology & Population Health and Pediatrics at Albert Einstein College of Medicine, and a lead investigator with the Hispanic Community Health Study/Study of Latinos (HCHS/SOL). Her research focuses on understanding how early life factors and risk factors over the life span influence adult CVD, diabetes, and aging.",
+    ],
+  },
+  {
+    name: "Paola Filigrana, PhD",
+    expertise: "Brain Health in Latinos",
+    photo: "paola-filigrana.jpg",
+    affiliations: [{ place: `${einstein}, Department of Epidemiology and Population Health`, role: "Research Assistant Professor" }],
+    bio: [
+      "Dr. Filigrana studies modifiable risk factors, life-course epidemiology, brain health, and cardiovascular health.",
+      "Dr. Filigrana is an epidemiologist interested in understanding how modifiable risk factors across a person’s lifespan influence brain health and cardiovascular health.",
     ],
   },
   {
@@ -103,37 +134,6 @@ export const experts: Expert[] = [
       "Dr. Pang obtained her Bachelor of Arts in Health and Societies and a Masters of Public Health at the University of Pennsylvania. She then went on to complete her Doctor of Medicine at the Herbert Wertheim College of Medicine at Florida International University. Afterwards, she came to New York, where she completed her Internal Medicine residency at Montefiore Medical Center in New York and also served as Chief Resident.",
       "Her clinical interests include medical education, quality and performance improvement, and creating longitudinal relationships in primary care.",
     ],
-  },
-  {
-    name: "Jessica Zwerling, MD, MS",
-    expertise: "Alzheimer’s Disease & Healthy Aging",
-    photo: "jessica-zwerling.jpg",
-    affiliations: [
-      { place: "Montefiore Einstein", role: "Director of the Center of Excellence for Alzheimer’s Disease" },
-      { place: einstein, role: "Professor of Neurology and Psychiatry" },
-    ],
-    bio: [
-      "Dr. Zwerling is a Professor in the Saul R. Korey Department of Neurology and a Professor in Psychiatry at the Albert Einstein College of Medicine. She is the Director of the Center of Excellence for Alzheimer’s Disease at Montefiore-Einstein. Dr. Zwerling’s clinical focus is on identifying risk factors for cognitive decline and dementia, as well as factors that promote successful aging. She conducts research on optimizing healthcare delivery systems and promoting health equity, the results of which have been published in numerous peer-reviewed journals. Her pioneered community based organization integrated model of care has been replicated across other health care systems. She is an international expert and serves as an advisor on many panels focused on neurodegenerative disease recognition and management, as well as clinical trials.",
-    ],
-  },
-  {
-    name: "Jason Cohen, MD",
-    expertise: "Alzheimer’s Disease, Dementia and Healthy Aging",
-    photo: "jason-cohen.jpg",
-    affiliations: [{ place: einstein, role: "Assistant Professor of Neurology and Psychiatry" }],
-    bio: [
-      "Jason Cohen, MD, is an Assistant Professor of Neurology and Psychiatry at Albert Einstein College of Medicine and Montefiore Medical Center in the Bronx, NY. He is based at the Montefiore Center for the Aging Brain, where he is part of a multidisciplinary team working to diagnose and manage cognitive decline in older adults. He is the Site Director for Education, and teaches health professionals and the public about dementia-related topics. He is passionate about working with the community and sharing accurate information to empower patients and caregivers. He is on the Medical Advisory Board for the Lewy Body Dementia Resource Center and collaborates with the Alzheimer's Association. Dr. Cohen's research interests include cognitive decline in Frontotemporal Dementia.",
-    ],
-  },
-  {
-    name: "Paola Ogando",
-    expertise: "Alzheimer's Caregiver Supports and Social Work",
-    photo: "paola-ogando.jpg",
-    affiliations: [
-      { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Program Director of Social Work and Patient Care Coordinator" },
-      { place: "JASA", role: "Program Director, Health Services" },
-    ],
-    bio: [],
   },
 ];
 
