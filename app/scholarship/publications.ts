@@ -8,6 +8,12 @@ export const publications: Publication[] = [
     url: "https://preprint.press.jhu.edu/pchp/index.php/preprints/bridging-research-accurate-information-and-dialogue-braid-improve-trust-clinical-research",
   },
   {
+    title: "“They Don’t Know Me, Except That I’m Crazy”: Psychiatric Patients’ Perceptions of Research Participation and Stigma",
+    authors: "Gonzalez-Lepage N, Ivantechenko M, Perez A, Breslow AS, Gutnick DN.",
+    journal: "Psychiatric Services. July 2026; 77(7):648–656",
+    url: "https://psychiatryonline.org/doi/full/10.1176/appi.ps.20250223",
+  },
+  {
     title: "Towards a learning healthcare community in the Bronx: evaluating the Bridging Research, Accurate Information and Dialogue (BRAID) model",
     authors: "McNeilly SM, Wang KW, Jacobs SA, Yone NS, Williams DA, Rapkin BD, Joseph CD, Gutnick DN.",
     journal: "Health Res Policy Syst. 2025",
