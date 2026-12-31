@@ -43,12 +43,12 @@ export function Scholarship({ publications, children }: { publications: Publicat
           </p>
         )}
         <ul>
-          {publications.map(({ title, authors, journal, url, communityAuthors, policyBriefUrl, manuscriptUrl }) => (
+          {publications.map(({ title, authors, journal, url, communityAuthors, policyBriefUrl, manuscriptUrl, pdfUrl, pdfRequiresAccess, abstractUrl, plainLanguageSummary }) => (
             <li key={title}>
               <h3>{url ? <a href={url}>{title} <ArrowUpRight size={18} /></a> : title}</h3>
               <p><PublicationAuthors authors={authors} communityAuthors={communityAuthors} /></p>
               <p><cite>{journal}</cite></p>
-              {(policyBriefUrl || manuscriptUrl) && (
+              {(policyBriefUrl || manuscriptUrl || pdfUrl || abstractUrl) && (
                 <div className="publication-reading-links">
                   {policyBriefUrl && (
                     <a className="policy-brief-link" href={policyBriefUrl}>
@@ -58,8 +58,24 @@ export function Scholarship({ publications, children }: { publications: Publicat
                   {manuscriptUrl && (
                     <a href={manuscriptUrl}>Free accepted manuscript <ArrowUpRight size={16} aria-hidden="true" /></a>
                   )}
+                  {pdfUrl && (
+                    <a href={pdfUrl}>
+                      {pdfRequiresAccess ? "Publisher PDF (access required)" : "Free full-text PDF"} <ArrowUpRight size={16} aria-hidden="true" />
+                    </a>
+                  )}
+                  {abstractUrl && (
+                    <a href={abstractUrl}>Free abstract <ArrowUpRight size={16} aria-hidden="true" /></a>
+                  )}
                 </div>
               )}
+              {plainLanguageSummary?.length ? (
+                <details className="publication-summary">
+                  <summary>Read the plain-language summary</summary>
+                  <div className="publication-summary-content">
+                    {plainLanguageSummary.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                  </div>
+                </details>
+              ) : null}
             </li>
           ))}
         </ul>
