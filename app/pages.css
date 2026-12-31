@@ -506,6 +506,51 @@ body:has(.contact-page) #get-involved {
   display: inline-block;
 }
 
+.publications .community-author,
+.publications .community-author-legend {
+  color: #176c72;
+}
+
+.publications .community-author {
+  font-weight: 700;
+}
+
+.publications .community-author sup {
+  font-size: 0.75em;
+  margin-left: 1px;
+}
+
+.publications .community-author-legend {
+  font-size: 0.95rem;
+  margin-top: 12px;
+}
+
+.publication-reading-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  margin-top: 14px;
+  font-size: 0.95rem;
+}
+
+.publication-reading-links a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-wrap: pretty;
+}
+
+.publication-reading-links .policy-brief-link {
+  color: #176c72;
+  font-weight: 700;
+}
+
+.publication-reading-links svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+
 .posters li {
   display: grid;
   grid-template-columns: 1fr minmax(220px, 360px);
