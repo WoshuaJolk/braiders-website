@@ -88,10 +88,13 @@ export const experts: Expert[] = [
     expertise: "Alzheimer's Caregiver Supports and Social Work",
     photo: "paola-ogando.jpg",
     affiliations: [
-      { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Program Director of Social Work and Patient Care Coordinator" },
+      { place: "Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease", role: "Director of Social Work / Lead Social Worker" },
       { place: "JASA", role: "Program Director, Health Services" },
     ],
-    bio: [],
+    bio: [
+      "Paola Karina Ogando is the Program Director of Health Services at JASA. Through JASA’s partnership with Montefiore, she also serves as the Director of Social Work / Lead Social Worker at the Montefiore Hudson Valley Center of Excellence for Alzheimer’s Disease (CEAD). In the Health Services Department, Paola helps provide essential services that promote health, prevent disease, and deliver health care to individuals, families, and communities through a primary health care approach.",
+      "During her decade-long tenure at JASA, Paola has served in several positions, including Program Director at the Dreiser Older Adult Center in Co-op City, Bronx, and Program Director of the Health Home Program, serving individuals aged 18 and older in Brooklyn and the Bronx.",
+    ],
   },
   {
     name: "Sri Raj, PhD, MA",
